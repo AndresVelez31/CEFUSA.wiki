@@ -1,4 +1,9 @@
+**Derivables
+--
+1. Derivable 1: Project Definition and Software Requirements Specification
+2. Derivable 2: Solution design and Funcionality preview
+3. Derivable 3: MVP
+4. Derivable 4: MVP + Documentation
 
-<img width="225" height="225" alt="CEFUSA logo" src="https://github.com/user-attachments/assets/b8c72c83-9bdf-450a-89e7-115d0ccd0358" />
 
-Welcome to the CEFUSA wiki!
+
