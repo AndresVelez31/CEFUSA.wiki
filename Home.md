@@ -1,9 +1,50 @@
-**Derivables
---
+**Derivables**
+---
 1. Derivable 1: Project Definition and Software Requirements Specification
 2. Derivable 2: Solution design and Funcionality preview
 3. Derivable 3: MVP
 4. Derivable 4: MVP + Documentation
+
+**Reports**
+---
+1. Weekly Meetings
+    - Weekly 1:
+    - Weekly 2:
+    - Weekly 3:
+    - Weekly 4:
+    - Weekly 5:
+    - Weekly 6: 
+    - Weekly 7:
+    - Weekly 8:
+    - Weekly 9:
+    - Weekly 10:
+    - Weekly 11:
+    - Weekly 12:
+    - Weekly 13:
+    - Weekly 14:
+    - Weekly 15:
+    - Weekly 16:
+    - Weekly 17:
+    - Weekly 18:
+
+2. Retrospective:
+    - Restrospective 1
+    - Restrospective 2
+    - Restrospective 3
+    - Restrospective 4
+
+**Activities**
+---
+1. Team members
+2. Product Vision Board
+3. Information Gathering
+4. Project References
+5. Functional Requirements
+6. Domain Model
+7. Elevator Pitch
+8. High Level Diagram
+9. UI Kit Activity
+
 
 
 
