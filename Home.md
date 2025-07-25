@@ -35,7 +35,7 @@
 
 **Activities**
 ---
-1. [Our Team Members](Team Members)
+1. [Our Team Members](https://github.com/AndresVelez31/CEFUSA/wiki/Team-Members)
 2. [Product Vision Board](Product-Vision-Board)
 3. Information Gathering
 4. Project References
