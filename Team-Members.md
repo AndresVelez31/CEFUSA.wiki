@@ -5,4 +5,4 @@
 ### * Sara Hurtado Metaute
 ### * Simón Mazo Gómez
 
-Go back to main: (click)(Home)
+Go back to main: [click](Home)
