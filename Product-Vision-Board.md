@@ -4,4 +4,4 @@
 
 ### The technic used for prioritize the requirements was MoSCoW 
 
-go back to main page: [home](click)
+go back to main page: [click](Home)
