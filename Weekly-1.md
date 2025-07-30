@@ -16,14 +16,14 @@
 - What have you planned for this week?
     - Work
 
-**Simon Mazo**
+**Simón Mazo**
 --- 
 - What work did you complete last week?
-    - All
+    - I prioritized the requirements along with the team, and redacted around 5 using the template. in the same way, I decorated and stablished kind of a Backlog aesthetic.
 - Are you facing any problems or issues?
-    - No
+    - Right now, no. Although to define requirements and redacted them (correctly) was pretty hard.
 - What have you planned for this week?
-    - Work
+    - To advance with the defined activities (elevator pitch... ) and start with the implementation of our solution this week
 
 **Sara Hurtado**
 --- 
