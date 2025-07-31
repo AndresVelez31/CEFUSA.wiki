@@ -1,6 +1,6 @@
 **Sebastian Salazar**
 --- 
--What work did you complete last week?
+- What work did you complete last week?
     - 
 - Are you facing any problems or issues?
     - 
