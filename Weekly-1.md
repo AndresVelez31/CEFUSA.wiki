@@ -19,9 +19,9 @@
 **Simón Mazo**
 --- 
 - What work did you complete last week?
-    - I prioritized the requirements along with the team, and redacted around 5 using the template. in the same way, I decorated and stablished kind of a Backlog aesthetic.
+    - We started with the research of business and with the understanding of the problem. We designed the product vision board and created the repository
 - Are you facing any problems or issues?
-    - Right now, no. Although to define requirements and redacted them (correctly) was pretty hard.
+    - the definition of requirements is hard and confusing
 - What have you planned for this week?
     - To advance with the defined activities (elevator pitch... ) and start with the implementation of our solution this week
 
