@@ -28,8 +28,8 @@
 **Sara Hurtado**
 --- 
 - What work did you complete last week?
-    - I prioritized the requirements along with the team, and redacted around 5 using the template. in the same way, I decorated and stablished kind of a Backlog aesthetic.
+    - This week, I worked on the requirements along with the team, where I focused on writing them correctly following the examples provide in class. I completed five requirements.
 - Are you facing any problems or issues?
-    - Right now, no. Although to define requirements and redacted them (correctly) was pretty hard.
+    - No, during the weekly we corrected small details. Such as the names of the requirements in the Backlog, making sure they were properly written.
 - What have you planned for this week?
-    - To correct and implement last changes to requirements and sprint-planning along with the team. Afterwards, the main objective is to start with the development.
+    - We are planning to continue with the development.
