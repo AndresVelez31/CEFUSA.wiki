@@ -28,8 +28,8 @@
 **Sara Hurtado**
 --- 
 - What work did you complete last week?
-    - This week, I worked on the requirements along with the team, where I focused on writing them correctly following the examples provide in class. I completed five requirements.
+    - We designed the product visual board following the instruction given by the teacher.
 - Are you facing any problems or issues?
-    - No, during the weekly we corrected small details. Such as the names of the requirements in the Backlog, making sure they were properly written.
+    - It was hard to define the requirments 
 - What have you planned for this week?
-    - We are planning to continue with the following activities such us the elevator pitch.
+    - We are planning to define correctly the requirments but also following the MoSCoW to decide in which sprint we will work the requirments.
