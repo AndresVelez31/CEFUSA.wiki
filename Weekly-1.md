@@ -10,11 +10,11 @@
 **Andres Velez**
 --- 
 - What work did you complete last week?
-    - Last week I wrote down 5 requirements and specified them. I worked on the backlog, also putting labels to the issues and designing the differents sprints to work on with the team.
+    - We searched for a bussiness to work with. We decided to do the project in collaboration with CEFUSA. We designed our product vision board and the general idea of the web application.
 - Are you facing any problems or issues?
-    - I have expirienced some problems with the requirements redaction, although I could did everything in order.
+    - At first, we had problems with the main focus of the project, but after a few hours of meetings we ended up having a clear idea.
 - What have you planned for this week?
-    - Work on the first requirements (Must) and begin with the differents task of the project.
+    - For the next week, we're going to work specially in the requirements and the prioritization, thus aiming to the primary functionalities of the web application.
 
 **Simón Mazo**
 --- 
