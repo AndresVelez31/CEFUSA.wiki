@@ -10,11 +10,11 @@
 **Andres Velez**
 --- 
 - What work did you complete last week?
-    - All
+    - Last week I wrote down 5 requirements and specified them. I worked on the backlog, also putting labels to the issues and designing the differents sprints to work on with the team.
 - Are you facing any problems or issues?
-    - No
+    - I have expirienced some problems with the requirements redaction, although I could did everything in order.
 - What have you planned for this week?
-    - Work
+    - Work on the first requirements (Must) and begin with the differents task of the project.
 
 **Simón Mazo**
 --- 
