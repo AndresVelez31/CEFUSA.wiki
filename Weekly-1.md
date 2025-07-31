@@ -1,11 +1,11 @@
 **Sebastian Salazar**
 --- 
 - What work did you complete last week?
-    - All
+    - We worked in the design of the requirements, each one define between 5 o 6 requirements with the correct steps (provided by the teacher). We tried to design and distribute the requirements per sprint.
 - Are you facing any problems or issues?
-    - No
+    - We had to change the vision and the purpose of the project due to the complexity of the first proposal (billing system).
 - What have you planned for this week?
-    - Work
+    - Firstly, the elevator pitch, and secondly the refinement of the requirements and the project architecture.
 
 **Andres Velez**
 --- 
