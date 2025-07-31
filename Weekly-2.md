@@ -27,9 +27,10 @@
 
 **Sara Hurtado**
 --- 
-What work did you complete last week?
-This week, I worked on the requirements along with the team, where I focused on writing them correctly following the examples provide in class. I completed five requirements.
-Are you facing any problems or issues?
-No, during the weekly we corrected small details. Such as the names of the requirements in the Backlog, making sure they were properly written.
-What have you planned for this week?
-We are planning to continue with the following activities such us the elevator pitch.
+-What work did you complete last week?
+    - This week, I worked on the requirements along with the team, where I focused on writing them correctly following the examples provide in class. I
+      completed five requirements.
+-Are you facing any problems or issues?
+    - No, during the weekly we corrected small details. Such as the names of the requirements in the Backlog, making sure they were properly written.
+-What have you planned for this week?
+    - We are planning to continue with the following activities such us the elevator pitch.
