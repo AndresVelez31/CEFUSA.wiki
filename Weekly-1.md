@@ -1,11 +1,11 @@
 **Sebastian Salazar**
 --- 
 - What work did you complete last week?
-    - We worked in the design of the requirements, each one define between 5 o 6 requirements with the correct steps (provided by the teacher). We tried to design and distribute the requirements per sprint.
+    - We looked for a business to work with, we found CEFUSA and then, We designed the product vision board with all the specs that our teacher told us. 
 - Are you facing any problems or issues?
-    - We had to change the vision and the purpose of the project due to the complexity of the first proposal (billing system).
+    - In this moment, everything is ok.
 - What have you planned for this week?
-    - Firstly, the elevator pitch, and secondly the refinement of the requirements and the project architecture.
+    - We planned the product vision board.
 
 **Andres Velez**
 --- 
