@@ -9,7 +9,7 @@
 ---
 1. Weekly Meetings
     - [Weekly 1: 2025-07-24](https://github.com/AndresVelez31/CEFUSA/wiki/Weekly-1)
-    - Weekly 2:
+    - [Weekly 2: 2025-08-01](https://github.com/AndresVelez31/CEFUSA/wiki/Weekly-2)
     - Weekly 3:
     - Weekly 4:
     - Weekly 5:
