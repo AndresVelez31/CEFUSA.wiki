@@ -1,7 +1,7 @@
 # Table of Contents
 * [1. Introduction](#Introduction)
      * [1.1. Product perspective](#ProductPer)
-     * [1.2. Product function](#ProductFunc)
+     * [1.2. Product functions](#ProductFunc)
 
 
 
