@@ -5,6 +5,7 @@
      * [1.3. User characteristics](#UserCha)
      * [1.4. Limitations](#Lim)
 * [2. References](#Ref)
+* [3. Specific requirements](#SR)
 
 
 # <a id="Introduction"> 1. Introduction </a>
@@ -58,7 +59,7 @@ d) Special packaging instructions for the code and the media to meet security, e
 initial loading, or other requirements. The SRS should explicitly state whether or not
 these information items are to be considered part of the requirements.
 
-#3. Specific requirements
+# <a id= "SR"> 3. Specific requirements </a>
 
 ...
 
