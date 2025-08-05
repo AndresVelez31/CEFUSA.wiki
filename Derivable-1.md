@@ -1,4 +1,108 @@
 # 1. Introduction
-----
-## 1.1 Purpose
----
+
+The Introduction section provides an overview of the Requirements Specifications and the scope of the system. The introduction section is divided into subsections. A general introduction should not be provided, only subsections should be developed. Use información from the product vision board.
+
+## 1.1. Product perspective 
+
+Define the system's relationship to other related products. If the product is an element of a
+larger system, then relate the requirements of that larger system to the functionality of the
+product covered by the SRS.
+If the product is an element of a larger system, then identify the interfaces between the product covered by the SRS and the larger system of which the product is an element. A block diagram showing the major elements of the larger system, interconnections, and external interfaces can be helpful. Describe how the software operates within the following constraints:
+
+a) System interfaces;
+b) User interfaces;
+c) Hardware interfaces;
+d) Software interfaces;
+e) Communications interfaces;
+f) Memory;
+g) Operations;
+h) Site adaptation requirements.
+
+## 1.2. Product functions
+Describe briefly the functionalities that the product will have.
+
+## 1.3. User characteristics 
+Describe those general characteristics of the intended groups of users of the product
+including characteristics that may influence usability, such as educational level, experience,
+disabilities, and technical expertise.
+
+## 1.4. Limitations
+Provide a general description of any other items that will limit the supplier's options, including:
+a) Regulatory policies;
+b) Hardware limitations (e.g., signal timing requirements);
+c) Interfaces to other applications;
+d) Parallel operation;
+e) Audit functions;
+f) Control functions;
+g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK);
+h) Quality requirements (e.g., reliability);
+i) Criticality of the application;
+j) Safety and security considerations;
+k) Physical/mental considerations
+
+# 2. References
+
+The SRS should contain additional supporting information including:
+a) Sample input/output formats, descriptions of cost analysis studies, or results of user
+surveys;
+b) Supporting or background information that can help the readers of the SRS;
+c) A description of the problems to be solved by the software;
+d) Special packaging instructions for the code and the media to meet security, export,
+initial loading, or other requirements. The SRS should explicitly state whether or not
+these information items are to be considered part of the requirements.
+
+#3. Specific requirements
+
+...
+
+## 3.1. Functions
+
+Functional requirements describe the system or system element functions or tasks to be
+performed. Define the fundamental actions that must take place in the software in accepting and
+processing the inputs and in processing and generating the outputs.
+Each team must define at least 20 functional requirements
+
+## 3.2. Usability requirements 
+
+Define usability (quality in use) requirements. Usability requirements and objectives for the
+software system include measurable effectiveness, efficiency, and satisfaction criteria in specific
+contexts of use.
+Each team must define at least 5 usability requirements.
+
+## 3.3. Logical database requirements
+
+Specify the logical requirements for any information that is to be placed into a database,
+including:
+a) Types of information used by various functions;
+b) Frequency of use;
+c) Accessing capabilities;
+d) Data entities and their relationships;
+e) Integrity constraints;
+f) Data retention requirements.
+Each team must define at least 5 logical database requirements.
+
+## 3.4. Constraints
+
+A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
+
+# 4. Video
+
+Add the link to the video, ensuring access: YouTube, Vimeo.
+All members must appear in the video.
+Video length: minimum 5 minutes - maximum 7 minutes.
+Content of the video:
+ Name of project or team.
+ Problem / opportunity / need.
+ Team members.
+ Proposed solution (explain your value proposal).
+ Top 12 functional requirements (prioritization activity must be done first).
+
+#5. Project management
+
+Create the project in GitHub and record top 10 requirements.
+Record weekly meetings (each student should answer: What did you do last week? What are you
+going to do this week? Are there any obstacles in the way?).
+Report retrospective (the team must answer: What should we continue to do (best practices)?
+What should we start doing (process improvements)? What should we stop doing (process
+problems and bottlenecks)?).
+Develop class assignments and add them to the wiki.
