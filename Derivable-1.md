@@ -1,11 +1,11 @@
 # Table of Contents
 * [1. Introduction](#Introduction)
-* [1.1. Product perspective](##Product perspective)
+     * [1.1. Product perspective](#ProductPer)
 
 
 # <a id="Introduction"> 1. Introduction </a>
 
-## <a id="Product perspective"> 1.1. Product Perspective </a> 
+# <a id="ProductPer"> 1.1. Product perspective </a>
 
 Define the system's relationship to other related products. If the product is an element of a
 larger system, then relate the requirements of that larger system to the functionality of the
