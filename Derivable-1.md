@@ -4,6 +4,7 @@
      * [1.2. Product functions](#ProductFunc)
      * [1.3. User characteristics](#UserCha)
      * [1.4. Limitations](#Lim)
+* [2. References](#Ref)
 
 
 # <a id="Introduction"> 1. Introduction </a>
@@ -46,7 +47,7 @@ i) Criticality of the application;
 j) Safety and security considerations;
 k) Physical/mental considerations
 
-# 2. References
+# <a id= "Ref" > 2. References </a>
 
 The SRS should contain additional supporting information including:
 a) Sample input/output formats, descriptions of cost analysis studies, or results of user
