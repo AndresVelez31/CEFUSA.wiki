@@ -6,6 +6,11 @@
      * [1.4. Limitations](#Lim)
 * [2. References](#Ref)
 * [3. Specific requirements](#SR)
+     * [3.1. functions](#func)
+     * [3.2. Usability requirements](#UR)
+     * [3.3. Logical database requirements](#LDR)
+     * [3.4. Constraints](#constr)
+* [4. Video](#video)
 
 
 # <a id="Introduction"> 1. Introduction </a>
@@ -48,7 +53,7 @@ i) Criticality of the application;
 j) Safety and security considerations;
 k) Physical/mental considerations
 
-# <a id= "Ref" > 2. References </a>
+# <a id= "Ref"> 2. References </a>
 
 The SRS should contain additional supporting information including:
 a) Sample input/output formats, descriptions of cost analysis studies, or results of user
@@ -63,21 +68,21 @@ these information items are to be considered part of the requirements.
 
 ...
 
-## 3.1. Functions
+## <a id= "func"> 3.1. Functions </a>
 
 Functional requirements describe the system or system element functions or tasks to be
 performed. Define the fundamental actions that must take place in the software in accepting and
 processing the inputs and in processing and generating the outputs.
 Each team must define at least 20 functional requirements
 
-## 3.2. Usability requirements 
+## <a id = "UR" > 3.2. Usability requirements </a>
 
 Define usability (quality in use) requirements. Usability requirements and objectives for the
 software system include measurable effectiveness, efficiency, and satisfaction criteria in specific
 contexts of use.
 Each team must define at least 5 usability requirements.
 
-## 3.3. Logical database requirements
+## <a id= "LDR"> 3.3. Logical database requirements </a>
 
 Specify the logical requirements for any information that is to be placed into a database,
 including:
@@ -89,11 +94,11 @@ e) Integrity constraints;
 f) Data retention requirements.
 Each team must define at least 5 logical database requirements.
 
-## 3.4. Constraints
+## <a id= "constr"> 3.4. Constraints </a>
 
 A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
 
-# 4. Video
+# <a id= "video"> 4. Video </a>
 
 Add the link to the video, ensuring access: YouTube, Vimeo.
 All members must appear in the video.
