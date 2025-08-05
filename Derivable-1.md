@@ -11,6 +11,7 @@
      * [3.3. Logical database requirements](#LDR)
      * [3.4. Constraints](#constr)
 * [4. Video](#video)
+* [5. Project management](#PM)
 
 
 # <a id="Introduction"> 1. Introduction </a>
@@ -110,7 +111,7 @@ Content of the video:
  Proposed solution (explain your value proposal).
  Top 12 functional requirements (prioritization activity must be done first).
 
-#5. Project management
+# <a id= "PM"> 5. Project management </a>
 
 Create the project in GitHub and record top 10 requirements.
 Record weekly meetings (each student should answer: What did you do last week? What are you
