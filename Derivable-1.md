@@ -2,6 +2,7 @@
 * [1. Introduction](#Introduction)
      * [1.1. Product perspective](#ProductPer)
      * [1.2. Product functions](#ProductFunc)
+     * [1.3. User characteristics](#UserCha)
 
 
 
@@ -23,10 +24,10 @@ f) Memory;
 g) Operations;
 h) Site adaptation requirements.
 
-## <a id="ProductFunc"> 1.1. Product functions </a>
+## <a id="ProductFunc"> 1.2. Product functions </a>
 Describe briefly the functionalities that the product will have.
 
-## 1.3. User characteristics 
+## <a id = "UserCha"> 1.3. User characteristics </a>
 Describe those general characteristics of the intended groups of users of the product
 including characteristics that may influence usability, such as educational level, experience,
 disabilities, and technical expertise.
