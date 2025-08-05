@@ -1,7 +1,5 @@
 # 1. Introduction
 
-The Introduction section provides an overview of the Requirements Specifications and the scope of the system. The introduction section is divided into subsections. A general introduction should not be provided, only subsections should be developed. Use información from the product vision board.
-
 ## 1.1. Product perspective 
 
 Define the system's relationship to other related products. If the product is an element of a
