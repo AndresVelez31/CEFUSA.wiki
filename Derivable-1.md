@@ -3,7 +3,7 @@
      * [1.1. Product perspective](#ProductPer)
      * [1.2. Product functions](#ProductFunc)
      * [1.3. User characteristics](#UserCha)
-
+     * [1.4. Limitations](#Lim)
 
 
 # <a id="Introduction"> 1. Introduction </a>
@@ -32,7 +32,7 @@ Describe those general characteristics of the intended groups of users of the pr
 including characteristics that may influence usability, such as educational level, experience,
 disabilities, and technical expertise.
 
-## 1.4. Limitations
+## <a id= "Lim"> 1.4. Limitations </a>
 Provide a general description of any other items that will limit the supplier's options, including:
 a) Regulatory policies;
 b) Hardware limitations (e.g., signal timing requirements);
