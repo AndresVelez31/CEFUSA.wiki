@@ -37,7 +37,7 @@
 ---
 1. [Our Team Members](https://github.com/AndresVelez31/CEFUSA/wiki/Team-Members)
 2. [Product Vision Board](Product-Vision-Board)
-3. [Requirements Priorization]()
-4. [Functional Requirements]()
+3. [Requirements Priorization](Requirements-Priorization)
+4. [Functional Requirements](Functional-Requirements)
 
 
