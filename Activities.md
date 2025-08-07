@@ -60,7 +60,7 @@
 | FR12 | IF the administrators request the export data feature THEN THE SYSTEM COULD BE ABLE TO EXPORT downloadable information (tables, dataview) IN PDF or CSV format BASED ON the administrator’s selection WITHIN 10 seconds. | Should   |
 | FR13 | After a user is successfully authenticated the system should assign a role-based permission set to the user, where administrators shall be able to perfom all CRUD operations, and teachers shall be able to access user information in read-only mode within 1 second of login. | Could    |
 | FR14 | The system shall provide administrators with the ability to create a new payment (ID, amount, date, kind of account, account, payment objec) related with a user within 3 seconds. | Must     |
-| FR15 | The system shall provide administrators with the ability to update payment information (ID, amount, date, kind of account, 16 - account, payment object) with a maximum charging time of 3 seconds. | Must     |
+| FR15 | The system shall provide administrators with the ability to update payment information (ID, amount, date, kind of account, account, payment object) with a maximum charging time of 3 seconds. | Must     |
 | FR16 | The system shall provide admins with the ability to delete payments (a full register) within 3 seconds. | Must     |
 | FR17 | The system shall display payments information (ID, amount, date, kind of account, account, payment object) depending on advanced criteria (filters) within 3 seconds. | Must     |
 | FR18 | If a user enters incorrect credentials during the login then the Cefusa system should display an authentication error message within 2 seconds.| Should   |
