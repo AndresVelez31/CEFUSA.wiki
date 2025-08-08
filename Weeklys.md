@@ -12,7 +12,7 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------|
 | **Sebastian Salazar Henao**     |                   We worked in the design of the requirements, each one define between 5 o 6 requirements with the correct steps (provided by the teacher). We tried to design and distribute the requirements per sprint.               |            We had to change the vision and the purpose of the project due to the complexity of the first proposal (billing system).                |                Firstly, the elevator pitch, and secondly the refinement of the requirements and the project architecture.
-            | | **Simon Mazo Gomez**            |                     I prioritized the requirements along with the team, and redacted around 5 using the template. in the same way, I decorated and stablished kind of a Backlog aesthetic.
+| **Simon Mazo Gomez**            |                     I prioritized the requirements along with the team, and redacted around 5 using the template. in the same way, I decorated and stablished kind of a Backlog aesthetic.
              |              Right now, no. Although to define requirements and redacted them (correctly) was pretty hard.
               |              To correct and implement last changes to requirements and sprint-planning along with the team. Afterwards, the main objective is to start with the development.
               |
