@@ -11,10 +11,19 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------|
-| **Sebastian Salazar Henao**     |                                  |                            |                            |
-| **Simon Mazo Gomez**            |                                  |                            |                            |
-| **Andres Felipe Velez Alvarez** |                                  |                            |                            |
-| **Sara Hurtado**                |                                  |                            |                            |
+| **Sebastian Salazar Henao**     |                   We worked in the design of the requirements, each one define between 5 o 6 requirements with the correct steps (provided by the teacher). We tried to design and distribute the requirements per sprint.               |            We had to change the vision and the purpose of the project due to the complexity of the first proposal (billing system).                |                Firstly, the elevator pitch, and secondly the refinement of the requirements and the project architecture.
+            |
+| **Simon Mazo Gomez**            |                     I prioritized the requirements along with the team, and redacted around 5 using the template. in the same way, I decorated and stablished kind of a Backlog aesthetic.
+             |              Right now, no. Although to define requirements and redacted them (correctly) was pretty hard.
+              |              To correct and implement last changes to requirements and sprint-planning along with the team. Afterwards, the main objective is to start with the development.
+              |
+| **Andres Felipe Velez Alvarez** |                 Last week I wrote down 5 requirements and specified them. I worked on the backlog, also putting labels to the issues and designing the differents sprints to work on with the team.
+                 |               I have expirienced some problems with the requirements redaction, although I could did everything in order.
+             |                   Work on the first requirements (Must) and begin with the differents task of the project.         |
+| **Sara Hurtado**                |               This week, I worked on the requirements along with the team, where I focused on writing them correctly following the examples provide in class. I completed five requirements.
+                   |              No, during the weekly we corrected small details. Such as the names of the requirements in the Backlog, making sure they were properly written.
+              |                We are planning to continue with the development.
+            |
 
 # Weekly 3
 
