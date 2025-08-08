@@ -8,7 +8,6 @@
 **Reports**
 ---
 1. [Weekly Meetings](https://github.com/AndresVelez31/CEFUSA/wiki/Weeklys)
-    - [Weekly 2: 2025-08-01](https://github.com/AndresVelez31/CEFUSA/wiki/Weekly-2)
    
 2. Retrospective:
     - Restrospective 1
