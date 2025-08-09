@@ -43,31 +43,14 @@ Core functionalities include:
 ## <a id = "UserCha"> 1.3. User characteristics </a>
 The intended users of the CEFUSA Football Corporation web application include a diverse group of latin stakeholders involved in the club’s administrative and sporting activities. The main user groups are: 
 
-1. **Administrative Staff** – Responsible for managing player and staff records, payments and content publication. they are familili
+1. **Administrative Staff** – Responsible for managing players and payments records but also the business content publication. They have Familiarity with office productivity tools (Excel, Word) and their educational level is mostly post-secondary or professional degrees. Wouldn't have problems with the usability of the software because of their technical expertise. 
 
-2. **Coaches** – Primarily focused on sports-related data such as training attendance, match performance, and tournament updates. They may use the platform sporadically and require an intuitive interface with quick access to relevant information, often from mobile devices. 
+2. **Coaches** – Primarily focused on students sports-related data such as training days, health conditions, etc. They have basic to intermediate technical expertise, and their educational level ranges from secondary education to professional degrees. Wouldn’t have problems navigating the software as long as it is intuitive, fast-loading, and focused on quick access to relevant information.
 
-3.  **General Public** – Interested in reading news, blogs, and institutional updates. They will interact with the public-facing sections of the platform, with no need for authentication. 
-
-
-**General Characteristics Influencing Usability:**
-
-* **Educational Level**: Ranges from secondary education to professional degrees, with no assumption of advanced technical training. 
-
-* **Technical Expertise:** Varies from minimal (parents or casual visitors) to intermediate (administrators familiar with office software). The interface must be intuitive and self-explanatory. 
-
-* **Device Usage:** Mixed use of desktops in offices or laptops at home, therefore, the platform must be fully responsive. 
-
-* **Language:** Primary language is Spanish (Colombia), with football-specific terminology for ease of understanding. 
-
-* **Time Availability:** Many users, particularly coaches and administrators, have limited time to perform digital tasks, so workflows should be optimized for speed and minimal clicks. 
-
-The application’s usability must accommodate this variety of users by offering a clean, consistent, and responsive design that supports both quick interactions and more complex administrative tasks without requiring extensive training. 
+3. **General Public** – Interested in reading news, blogs, and institutional updates. They have minimal to basic technical expertise, including parents and casual visitors, and their educational level varies from secondary education to university graduates. Wouldn’t face usability issues if the platform remains visually appealing, easy to navigate, and offers instant access to content without complex interactions.
 
 ## <a id= "Lim"> 1.4. Limitations </a>
 The development of the CEFUSA administrative platform must take into account several limitations that may restrict technical options, functional scope, and implementation strategies. These are detailed below: 
-
-**Regulatory Policies:** The platform must comply with Colombian regulations related to data protection, especially regarding the management of personal, medical, and financial data of minors (players). This restricts how data is stored, processed, and shared, requiring strict user authentication, limited access by roles, and encrypted data handling. 
 
 **Hardware Limitations:** The application's performance may be affected by some limitations including signal timing requirements and processing capacity, may affect the application's performance, potentially reducing its responsiveness and overall functionality. Therefore, Depending on the technological infrastructure available (Administrative staff computers and electronic resources and devices), there may be limitations in terms of processing capacity, data storage and availability of communication networks. 
 
@@ -146,7 +129,7 @@ The system will centralize all information in a single, responsive, and role-con
 | **FN-05** | The system shall provide administrators with the ability to delete Users (a full register) within 3 seconds. | MUST |
 | **FN-06** | The system shall provide administrators with the ability to create a new user (name, ID, phone number, email, birth date, address, etc) within 3 seconds. | MUST |
 | **FN-07** | The system could provide administrators with the ability to delete the content posted by themselves (news, blogs, tournaments, etc.) in the home page within 5 seconds. | COULD |
-| **FN-08** | The system shall display users information (name, ID, phone number, email, birth date, address, etc) depending on advanced criteria (filters) within 3 seconds. | MUST |
+| **FN-08** | The system shall display users information (name, ID, phone number, email, birth date, address, etc) depending on advanced criteria (filters) complying with the "habeas data" Colombian-law | MUST |
 | **FN-09** | If the administrator requests a data dashboard, then the system should display a detailed and graphical dashboard showing payments and players information filtered according to the administrator’s selected criteria, within 5 seconds. | SHOULD |
 | **FN-10** | The system could be able to let users contact support towards WhatsApp hyperlink in a logo that redirects them to the WhatsApp chat with support within 10 seconds. | COULD |
 | **FN-11** | The system could display an “About Us” section with information about who we are, mission, vision, and quality policies of CEFUSA within 3 seconds. | COULD |
