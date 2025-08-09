@@ -86,9 +86,9 @@ The development of the CEFUSA administrative platform must take into account sev
 
 ## <a id= "func"> 3.1. Functions </a>
 
-| **ID**      | **Requirement**| **Priority**|
+|    **ID**      | **Requirement**| **Priority**|
 |---------|-------------|----------|
-| **FN-01** | The system shall display a login page to complete the users authentication within 5 seconds under normal conditions. | MUST |
+| _**FN-01**_ | The system shall display a login page to complete the users authentication within 5 seconds under normal conditions. | MUST |
 | **FN-02** | The system could display general CEFUSA's Information (tournaments, match day, social media, contact, photos, etc.) for it's users with a maximum charging time of 3 seconds. | COULD |
 | **FN-03** | The system could provide administrators with the ability to post CEFUSA's general information (tournaments, match days, etc) in the home page with a maximum uploading time of 4 seconds. | COULD |
 | **FN-04** | The system shall provide administrators with the ability to update users information (name, ID, phone number, email, birth date, address, etc.) with a maximum charging time of 3 seconds. | MUST |
