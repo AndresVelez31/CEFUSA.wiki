@@ -29,9 +29,16 @@ The system will be developed using:
 - **External services:** OpenAI (chatGPT) for smarter recommendations and automatization.  
 
 ## <a id="ProductFunc"> 1.2. Product functions </a>
-The system will support the operational, administrative, and informational processes of the CEFUSA Football Corporation through a centralized web platform. Core functionalities include user registration and profile management (storing personal, medical, and club-related data), role-based access control (administrator, coach, and public user), and payment tracking with details such as amount, status, and history.  
+The system will support the operational, administrative, and informational processes of the CEFUSA Football Corporation through a centralized web platform. 
 
-The system will also generate dashboards to visualize key performance indicators and will include tools to export relevant data to support decision-making processes. Additionally, the platform will present dynamic content like news, tournaments, and blog posts, along with static institutional content (mission, vision, quality policies). A direct contact feature via WhatsApp will facilitate communication with the institution. 
+Core functionalities include:
+- Management of **user's information**.
+- Role-based data access control (administrator, coach, and public user).
+- Management of **payment's information**.
+- Dashboards generation to visualize key performance indicators.
+- Export relevant data to support decision-making processes.
+- Blog-Posting feature to show dynamic content of the business like news, tournaments, and blog posts, along with static institutional content (mission, vision, quality policies). 
+- Contact feature via WhatsApp to facilitate communication with the institution. 
 
 ## <a id = "UserCha"> 1.3. User characteristics </a>
 The intended users of the CEFUSA Football Corporation web application include a diverse group of stakeholders involved in the club’s administrative and sporting activities. The main user groups are: 
