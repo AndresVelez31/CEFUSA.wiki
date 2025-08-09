@@ -60,51 +60,27 @@ The development of the CEFUSA administrative platform must take into account sev
 
 - **Criticality of the Application:** Though not life-critical, the platform is operationally critical for CEFUSA’s day-to-day management of payments, registrations, and communication. Downtime or data loss could directly affect institutional credibility and user trust. 
 
-- **Safety and Security Considerations:** The CEFUSA football corporation web application must incorporate robust security protocols to safeguard sensitive user data, maintain data integrity, and effectively prevent unauthorized access.  
+- **Safety and Security Considerations:** The CEFUSA football corporation web application must incorporate security protocols to safeguard sensitive user data, maintain data integrity, and effectively prevent unauthorized access.  
 
 # <a id= "Ref"> 2. References </a>
 
-**a) Sample Input/Output Formats, Cost Analysis, and User Feedback**
+## Technical Dependencies
 
-* **Sample Input:** Player registration form including fields such as full name, date of birth, medical information, payment status, and team assignment. 
+| **#**      | **Source**| **URL** |**description**|
+|---------|-------------|----------|---------------|
+| 1 | **Django Generic Views** | docs.djangoproject.com | Base for the BackEnd operations |
+| 2 | **Bootstrap 5 Components** | getbootstrap.com | User Interface styling |
+| 3 | **SQLite** | sqlite.org | Data base functionalities | 
+| 4 | **HTML** | developer.mozilla.org/en-US/docs/Web/HTML | Structure of the user views |
+| 5 | **CSS** | developer.mozilla.org/en-US/docs/Web/CSS | Decoration of the user views |
+| 6 | **Django CSRF Protection** | docs.djangoproject.com | basic security |
 
-* **Sample Output:** Administrative dashboard showing key metrics (active players, pending payments, upcoming tournaments) 
+## External resources
 
-* **User Feedback:** Informal interviews with administrative staff and coaches revealed the need for quick, mobile-friendly access to sports statistics and payment information. 
-
-* **Cost Analysis:** Initial implementation on Django + Bootstrapwith SQLite will minimize infrastructure costs, with the possibility to migrate to MySQL when scaling. 
-
-**b) Supporting/Background Information**
-
-* Current operations rely heavily on Excel spreadsheets (database) and informal communication channels (WhatsApp, verbal updates), creating traceability and error issues. 
-
-* Users could have different role been the most basic (parents/public) to intermediate (administrative staff familiar with office tools). 
-
-* The platform must remain bilingual-ready, though the initial release will be Spanish-only. 
-
-**c) Description of the Problem to Be Solved**
-
-The lack of a centralized, secure, and accessible platform for managing administrative and sports-related information results in: 
-
-* Data fragmentation across multiple spreadsheets and communication tools. 
-
-* Inefficient processes for payment tracking, record updates, and content publication. 
-
-* Limited visibility of sports statistics and institutional information for coaches, players, and the public (parents or interested people). 
-
-
-The system will centralize all information in a single, responsive, and role-controlled web application, improving data integrity, decision-making, and user satisfaction. 
-
- 
-**d) Special Packaging Instructions**
-
-* **Deployment:** Delivered a Django application with Bootstrap-based frontend and SQLite database (with migration capability). 
-
-* **Security:** Data encrypted in transit (HTTPS) and at rest (database encryption for sensitive fields). 
-
-* **Initial Loading:** Database populated with existing player and staff records from current Excel files; migration scripts provided. 
-
-* **Hosting Requirements:** Compatible with Linux-based VPS or cloud services with Python 3.10+. 
+| **#**      | **Source**| **URL** |**description**|
+|------------|-----------|----------|--------------|
+| 1 | **Whatsapp** |www.whatsapp.com/?lang=es_LA | logo link to chat with the organization |
+| 2 | **OpenAI** | openai.com | smarter recommendations and automatization.  |
 
 # <a id= "SR"> 3. Specific requirements </a>
 
