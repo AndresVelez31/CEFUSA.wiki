@@ -52,25 +52,15 @@ The intended users of the CEFUSA Football Corporation web application include a 
 ## <a id= "Lim"> 1.4. Limitations </a>
 The development of the CEFUSA administrative platform must take into account several limitations that may restrict technical options, functional scope, and implementation strategies. These are detailed below: 
 
-**Hardware Limitations:** The application's performance may be affected by some limitations including signal timing requirements and processing capacity, may affect the application's performance, potentially reducing its responsiveness and overall functionality. Therefore, Depending on the technological infrastructure available (Administrative staff computers and electronic resources and devices), there may be limitations in terms of processing capacity, data storage and availability of communication networks. 
+- **Data Privacy Limitation:** The system is restricted by the need to comply with Colombia’s Habeas Data Law (Law 1581 of 2012) and regulations for handling minors’ personal data. As a result, certain information of users under 18 (such as full ID number, address, and contact details) must be masked, hidden, or inaccessible to unauthorized roles, which may limit data availability for some operations and reports.
 
-**Interfaces to Other Applications:** While no third-party integrations are planned initially, future compatibility with accounting or payment systems ( PayU, PSE, Wompi) may be required. This imposes a limitation on how APIs are structured and requires the architecture to support potential extensions. 
+- **Hardware Limitations:** The application's performance may be impacted by factors such as signal timing, processing capacity, data storage, and network availability, which depend on the technological infrastructure of administrative staff computers and other devices.
 
-**Parallel Operation:** The application must support simultaneous access by administrators, coaches, and general people. Limitations may arise from the hosting environment or database concurrency, requiring efficient request handling and avoidance of blocking operations to maintain system responsiveness. 
-
-**Audit Functions:** The system must log key events such as login attempts, payment modifications, and data updates for accountability. However, excessive audit granularity may affect performance and storage. A balance must be found between traceability and performance. 
-
-**Control Functions:** Role-based access control will be implemented, but complexity in defining fine-grained permissions (such as the partial visibility by coaches) could limit flexibility. Controls must be simple, maintainable, and based on clearly defined roles (Admin, Coach, Public). 
-
-**Signal Handshake Protocols:** As a web-based system operating over HTTP/HTTPS, classic handshake protocols like XON-XOFF or ACK-NACK are not directly applicable. However, network latency, timeout management, and acknowledgment of success/failure in requests (via HTTP status codes and messages) must be handled carefully to ensure reliable communication. Therefore, factors like network congestion, synchronization errors, or issues in data reception could impact the reliability and efficiency of communication between components. 
-
-**Quality Requirements:** Ensuring adherence to quality requirements (encompassing reliability, scalability, and performance) may introduce significant constraints on the design and development of the CEFUSA football corporation web application. These constraints necessitate meticulous planning and strategic decision-making to guarantee that the final product aligns with client expectations. 
+- **Concurrent Access Limitation:** The system’s performance may degrade under simultaneous use by multiple roles due to hosting capacity or database concurrency limits, potentially reducing responsiveness unless requests are handled efficiently. 
 
 **Criticality of the Application:** Though not life-critical, the platform is operationally critical for CEFUSA’s day-to-day management of payments, registrations, and communication. Downtime or data loss could directly affect institutional credibility and user trust. 
 
-**Safety and Security Considerations:** The CEFUSA football corporation web application must incorporate robust security protocols to safeguard sensitive user data, maintain data integrity, and effectively prevent unauthorized access. 
-
-**Physical/Mental Considerations:** Some users, especially parents or older staff members, may have reduced digital literacy or mild visual impairments, so is necessary to ensure the application is inclusive and accessible to users with disabilities or special needs, potentially imposing constraints on design and usability. Therefore, the platform must avoid information overload, maintain visual clarity, and ensure accessibility through contrast, font size, and logical navigation.  
+**Safety and Security Considerations:** The CEFUSA football corporation web application must incorporate robust security protocols to safeguard sensitive user data, maintain data integrity, and effectively prevent unauthorized access.  
 
 # <a id= "Ref"> 2. References </a>
 
