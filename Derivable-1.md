@@ -139,26 +139,26 @@ The system will centralize all information in a single, responsive, and role-con
 
 | **ID**      | **Requirement**| **Priority**|
 |---------|-------------|----------|
-| **FN-01** | The system shall display a login page to complete the user's authentication within 5 seconds under normal conditions. | MUST |
-| **FN-02** | The system could display general CEFUSA's information for its users with a maximum loading time of 3 seconds. | COULD |
-| **FN-03** | The system could provide administrators with the ability to post CEFUSA’s general information (tournaments, match days, etc.) with a maximum uploading time of 4 seconds. | COULD |
-| **FN-04** | The system shall provide administrators with the ability to update users' information (name, ID, phone number, email, birth date, address, etc.) with a maximum loading time of 3 seconds. | MUST |
-| **FN-05** | The system shall provide administrators with the ability to delete users (a full register) within 3 seconds. | MUST |
-| **FN-06** | The system shall provide administrators with the ability to create a new user (name, ID, phone number, email, birth date, address, etc.) within 3 seconds. | MUST |
-| **FN-07** | The system could provide administrators with the ability to delete the content posted by themselves (news, blogs, tournaments, etc.) within 5 seconds. | COULD |
-| **FN-08** | While a privileged role (teachers, administrators, and accounting staff) is on the user's information page, the system shall display users' information (name, ID, phone number, email, birth date, address, etc.) depending on advanced criteria (filters) within 3 seconds. | MUST |
-| **FN-09** | If the administrator requests a data dashboard, the system should display a detailed and graphical dashboard showing payments, attendance, and player performance statistics, filtered according to the administrator’s selected criteria, within 5 seconds. | SHOULD |
-| **FN-10** | The system could let users contact support through a WhatsApp hyperlink in a logo that redirects them to the WhatsApp chat with support within 10 seconds. | COULD |
+| **FN-01** | The system shall display a login page to complete the users authentication within 5 seconds under normal conditions. | MUST |
+| **FN-02** | The system could display general CEFUSA's Information (tournaments, match day, social media, contact, photos, etc.) for it's users with a maximum charging time of 3 seconds. | COULD |
+| **FN-03** | The system could provide administrators with the ability to post CEFUSA's general information (tournaments, match days, etc) in the home page with a maximum uploading time of 4 seconds. | COULD |
+| **FN-04** | The system shall provide administrators with the ability to update users information (name, ID, phone number, email, birth date, address, etc.) with a maximum charging time of 3 seconds. | MUST |
+| **FN-05** | The system shall provide administrators with the ability to delete Users (a full register) within 3 seconds. | MUST |
+| **FN-06** | The system shall provide administrators with the ability to create a new user (name, ID, phone number, email, birth date, address, etc) within 3 seconds. | MUST |
+| **FN-07** | The system could provide administrators with the ability to delete the content posted by themselves (news, blogs, tournaments, etc.) in the home page within 5 seconds. | COULD |
+| **FN-08** | The system shall display users information (name, ID, phone number, email, birth date, address, etc) depending on advanced criteria (filters) within 3 seconds. | MUST |
+| **FN-09** | If the administrator requests a data dashboard, then the system should display a detailed and graphical dashboard showing payments and players information filtered according to the administrator’s selected criteria, within 5 seconds. | SHOULD |
+| **FN-10** | The system could be able to let users contact support towards WhatsApp hyperlink in a logo that redirects them to the WhatsApp chat with support within 10 seconds. | COULD |
 | **FN-11** | The system could display an “About Us” section with information about who we are, mission, vision, and quality policies of CEFUSA within 3 seconds. | COULD |
-| **FN-12** | If the administrators request the export data feature, then the system could export downloadable information (tables, data view) in PDF or CSV format based on the administrator’s selection within 10 seconds. | COULD |
-| **FN-13** | The CEFUSA system could assign predefined roles to a user upon login, enforcing CRUD-level permissions based on role definitions within 3 seconds under normal conditions. | COULD |
-| **FN-14** | The system shall provide administrators with the ability to create a new payment (ID, amount, date, kind of account, account, payment object) related to a user within 3 seconds. | MUST |
-| **FN-15** | The system shall provide administrators with the ability to update payment information (ID, amount, date, kind of account, account, payment object) with a maximum loading time of 3 seconds. | MUST |
+| **FN-12** | If the administrators request the export data feature then the system could be able to export downloadable information (tables, dataview) IN PDF or CSV format based on the administrator’s selection within 10 seconds. | COULD |
+| **FN-13** | After a user is successfully authenticated the system should assign a role-based permission set to the user. If the user is an administrator, they will be able to perfom all CRUD operations, and if is a teacher, they will be able to access user information in read-only mode within 4 second of login. | COULD |
+| **FN-14** | The system shall provide administrators with the ability to create a new payment (ID, amount, date, kind of account, account, payment objec) related with a user within 3 seconds. | MUST |
+| **FN-15** | The system shall provide administrators with the ability to update payment information (ID, amount, date, kind of account, 16 - account, payment object) with a maximum charging time of 3 seconds. | MUST |
 | **FN-16** | The system shall provide admins with the ability to delete payments (a full register) within 3 seconds. | MUST |
-| **FN-17** | While a privileged role (teachers, administrators, and accounting staff) is on the payments information page, the system shall display payments information (ID, amount, date, kind of account, account, payment object) depending on advanced criteria (filters) within 3 seconds. | MUST |
-| **FN-18** | If a privileged user (teachers, administrators, and accounting staff) enters incorrect credentials during the login, then the CEFUSA system should display an authentication error message within 2 seconds. | SHOULD |
-| **FN-19** | If the user presses the “Forgot your password?” link on the login page, then the system should be able to send the current password to the user’s email within 1 minute. | SHOULD |
-| **FN-20** | The system could provide privileged roles (teachers, administrators, and accounting staff) with the ability to log out of the web application within 4 seconds. | COULD |
+| **FN-17** |The system shall display payments information (ID, amount, date, kind of account, account, payment object) depending on advanced criteria (filters) within 3 seconds. | MUST |
+| **FN-18** | If a user enters incorrect credentials during the login then the Cefusa system should display an authentication error message within 2 seconds. | SHOULD |
+| **FN-19** | If the user presses the “Forgot your password?” link in the login page then the system should be able to send the current password towards the user’s email within 1 minute. | SHOULD |
+| **FN-20** | If a user is already logged in then The system could provide users with the ability to log out the web application within 2 seconds. | COULD |
 
 
 ## <a id = "UR" > 3.2. Usability requirements </a>
