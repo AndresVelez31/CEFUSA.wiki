@@ -58,9 +58,9 @@ The development of the CEFUSA administrative platform must take into account sev
 
 - **Concurrent Access Limitation:** The system’s performance may degrade under simultaneous use by multiple roles due to hosting capacity or database concurrency limits, potentially reducing responsiveness unless requests are handled efficiently. 
 
-**Criticality of the Application:** Though not life-critical, the platform is operationally critical for CEFUSA’s day-to-day management of payments, registrations, and communication. Downtime or data loss could directly affect institutional credibility and user trust. 
+- **Criticality of the Application:** Though not life-critical, the platform is operationally critical for CEFUSA’s day-to-day management of payments, registrations, and communication. Downtime or data loss could directly affect institutional credibility and user trust. 
 
-**Safety and Security Considerations:** The CEFUSA football corporation web application must incorporate robust security protocols to safeguard sensitive user data, maintain data integrity, and effectively prevent unauthorized access.  
+- **Safety and Security Considerations:** The CEFUSA football corporation web application must incorporate robust security protocols to safeguard sensitive user data, maintain data integrity, and effectively prevent unauthorized access.  
 
 # <a id= "Ref"> 2. References </a>
 
