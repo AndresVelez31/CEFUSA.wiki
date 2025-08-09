@@ -79,7 +79,7 @@ The development of the CEFUSA administrative platform must take into account sev
 
 | **#**      | **Source**| **URL** |**description**|
 |------------|-----------|----------|--------------|
-| 1 | **Whatsapp** |www.whatsapp.com/?lang=es_LA | logo link to chat with the organization |
+| 1 | **Whatsapp** |whatsapp.com | logo link to chat with the organization |
 | 2 | **OpenAI** | openai.com | smarter recommendations and automatization.  |
 
 # <a id= "SR"> 3. Specific requirements </a>
