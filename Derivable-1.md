@@ -18,11 +18,15 @@
 
 ## <a id="ProductPer"> 1.1. Product perspective </a>
 
-The system to be developed is an **independent web application aimed at the digital transformation of the administrative processes** of the CEFUSA Football Corporation. Currently, the institution manages its information through Excel spreadsheets and informal channels, which generates problems in traceability, human errors, and lack of timely access to data. This program seeks to centralize and digitize the management of data related to **users, payments, sports statistics, institutional news, and informational content**, thereby improving operational efficiency and the experience of all users involved, both administrators and clients. 
+The system to be developed is an independent web application aimed at the digital transformation of the administrative processes of the CEFUSA Football Corporation. Currently, the institution manages its information through Excel spreadsheets and informal channels, which generates problems in traceability, human errors, and lack of timely access to data.
 
-The application will allow CEFUSA to manage essential information such as: **registration of players and staff**, including their personal, medical, and sports data; **payment tracking and control**, including payment status, amounts, dates; **generation of administrative dashboards** to support data-driven decision-making; and the **visualization of informational content** such as tournaments, news, blogs, and institutional policies. 
+This program seeks to centralize and digitize the management of data related to **users, payments, institutional news, and informational content**, thereby improving operational efficiency and the experience of all users involved, both administrators and clients. 
 
-The system will be developed using the **Django framework (Python)**, which offers a robust, secure, and scalable architecture. The frontend design will be implemented using **Bootstrap**, ensuring a modern and responsive user experience across various devices. The initial database will be **SQLite**, due to its ease of integration and lightweight structure, although the system design allows for migration to a more robust solution in later stages if the user base and data volume grow significantly. 
+The system will be developed using:
+- **BackEnd: ** Django 5 framework (Python), which offers a robust, secure, and scalable architecture.
+- ** frontend design: ** will be implemented using Bootstrap 5, ensuring a modern and responsive user experience across various devices. 
+- ** database: ** will be SQLite, due to its ease of integration and lightweight structure, although the system design allows for migration to a more robust solution in later stages if the user base and data volume grow significantly. 
+- ** External services: ** OpenAI (chatGPT) for smarter recommendations and automatization.  
 
 ## <a id="ProductFunc"> 1.2. Product functions </a>
 The system will support the operational, administrative, and informational processes of the CEFUSA Football Corporation through a centralized web platform. Core functionalities include user registration and profile management (storing personal, medical, and club-related data), role-based access control (administrator, coach, and public user), and payment tracking with details such as amount, status, and history.  
