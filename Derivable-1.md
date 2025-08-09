@@ -41,13 +41,13 @@ Core functionalities include:
 - Contact feature via WhatsApp to facilitate communication with the institution. 
 
 ## <a id = "UserCha"> 1.3. User characteristics </a>
-The intended users of the CEFUSA Football Corporation web application include a diverse group of stakeholders involved in the club’s administrative and sporting activities. The main user groups are: 
+The intended users of the CEFUSA Football Corporation web application include a diverse group of latin stakeholders involved in the club’s administrative and sporting activities. The main user groups are: 
 
-1. **Administrative Staff** – Responsible for managing player and staff records, payments, sports statistics, and content publication. They may have varying levels of technical expertise, from basic to intermediate, and are accustomed to working with Excel spreadsheets and informal communication channels. 
+1. **Administrative Staff** – Responsible for managing player and staff records, payments and content publication. they are familili
 
 2. **Coaches** – Primarily focused on sports-related data such as training attendance, match performance, and tournament updates. They may use the platform sporadically and require an intuitive interface with quick access to relevant information, often from mobile devices. 
 
-3.  **General Public** – Interested in reading news, blogs, and institutional updates. They will interact with the public-facing sections of the platform, often on mobile, with no need for authentication. 
+3.  **General Public** – Interested in reading news, blogs, and institutional updates. They will interact with the public-facing sections of the platform, with no need for authentication. 
 
 
 **General Characteristics Influencing Usability:**
