@@ -66,21 +66,22 @@ The development of the CEFUSA administrative platform must take into account sev
 
 ## Technical Dependencies
 
-| **#**      | **Source**| **URL** |**description**|
+| **#**      | **Source**| **URL** |**Description**|
 |---------|-------------|----------|---------------|
 | 1 | **Django Generic Views** | docs.djangoproject.com | Base for the BackEnd operations |
 | 2 | **Bootstrap 5 Components** | getbootstrap.com | User Interface styling |
 | 3 | **SQLite** | sqlite.org | Data base functionalities | 
 | 4 | **HTML** | developer.mozilla.org/en-US/docs/Web/HTML | Structure of the user views |
 | 5 | **CSS** | developer.mozilla.org/en-US/docs/Web/CSS | Decoration of the user views |
-| 6 | **Django CSRF Protection** | docs.djangoproject.com | basic security |
+| 6 | **Django CSRF Protection** | docs.djangoproject.com | Basic security |
 
 ## External resources
 
-| **#**      | **Source**| **URL** |**description**|
+| **#**      | **Source**| **URL** |**Description**|
 |------------|-----------|----------|--------------|
-| 1 | **Whatsapp** |whatsapp.com | logo link to chat with the organization |
-| 2 | **OpenAI** | openai.com | smarter recommendations and automatization.  |
+| 1 | **Whatsapp** |whatsapp.com | Logo link to chat with the organization |
+| 2 | **OpenAI** | openai.com | Smarter recommendations and automatization.  |
+| 3 | **Paola V | https://hal.science/hal-02502411 | Template for the specification of requirements in semi-structured natural language |
 
 # <a id= "SR"> 3. Specific requirements </a>
 
