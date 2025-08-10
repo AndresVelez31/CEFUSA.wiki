@@ -81,7 +81,7 @@ The development of the CEFUSA administrative platform must take into account sev
 |------------|-----------|----------|--------------|
 | 1 | **Whatsapp** |whatsapp.com | Logo link to chat with the organization |
 | 2 | **OpenAI** | openai.com | Smarter recommendations and automatization.  |
-| 3 | **Paola V | https://hal.science/hal-02502411 | Template for the specification of requirements in semi-structured natural language |
+| 3 | **Paola V** | https://hal.science/hal-02502411 | Template for the specification of requirements in semi-structured natural language |
 
 # <a id= "SR"> 3. Specific requirements </a>
 
