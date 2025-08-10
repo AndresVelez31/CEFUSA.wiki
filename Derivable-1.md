@@ -115,7 +115,7 @@ The development of the CEFUSA administrative platform must take into account sev
 
 | **ID**| **Requirement**|
 |---------|-------------|
-| **UR-01** | If a technical error occurs, then the system shall display a clear and non-technical message that informs the user of the issue and suggests the next step to resolve it (as an example: network error banners include a “Reintentar” button). |
+| **UR-01** | If a technical error occurs, then the system shall display a non-technical message that informs the user of the issue and suggests the next step to resolve it (as an example: network error banners include a “Reintentar” button). |
 | **UR-02** | While users are navigating the web platform, the interface should provide an intuitive and easy use, following a logical structure that aligns with common design principles and user expectations. |
 | **UR-03** | The system shall be visually consistent (layout, typography, icons, spacing, color palette) across all modules (users, payments, dashboards, news) using a single Bootstrap-based style guide. |
 | **UR-04** | Pages shall load quickly and feel responsive under normal load. The system shall be able to ensure that all pages load within 3 seconds from any devices with standard internet connections. |
