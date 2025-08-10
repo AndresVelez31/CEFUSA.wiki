@@ -136,10 +136,9 @@ The development of the CEFUSA administrative platform must take into account sev
 | **LDR-06** | `jornadaEntreno` in **Jugador** must be `"Mañana"` or `"Tarde"`. |
 | **LDR-07** | `enfermedad` and `contraindicacion` in **Jugador** must be `"Sí"` or `"No"`. |
 | **LDR-08** | A **Pago** has `idPago`, `fecha`, `descripcion`, `sucursal`, `referencia1`, `referencia2`, `nombre`, `motivo`, `facturaVenta`, `reciboCaja`, `comentario`, and `responsable` (FK). |
-| **LDR-09** | Relationship: **Acudiente** ↔ **Jugador** — Each **Acudiente** may be linked to multiple **Jugadores**, but each **Jugador** must reference exactly one **Acudiente**. |
-| **LDR-10** | Relationship: **Acudiente** ↔ **Pago** — Each **Acudiente** may be linked to multiple **Pagos**, but each **Pago** must reference exactly one **Acudiente**. |
-| **LDR-11** | The **Pago** table is expected to have the highest frequency of operations compared to other tables, requiring efficient indexing for performance. |
-| **LDR-12** | The database must be capable of storing and efficiently managing approximately 300 records per table without degradation of performance. |
+| **LDR-09** |Each **Acudiente** may be linked to multiple **Jugadores**, but each **Jugador** must reference exactly one **Acudiente**. |
+| **LDR-10** | Each **Acudiente** may be linked to multiple **Pagos**, but each **Pago** must reference exactly one **Acudiente**. |
+| **LDR-11** | The database must be capable of storing and efficiently managing approximately 300 records per table without degradation of performance. |
 
 
 ## <a id= "constr"> 3.4. Constraints </a>
