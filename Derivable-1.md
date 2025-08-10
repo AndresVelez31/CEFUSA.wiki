@@ -122,7 +122,7 @@ The development of the CEFUSA administrative platform must take into account sev
 | **UR-05** | The system shall provide immediate, unambiguous feedback for user actions (save, update, payment recorded, content published) via toasts/banners. (Success/failure messages appear within 1 second of completion, stay visible ≥ 3 seconds, and are announced to screen readers). |
 | **UR-06** | The system shall prevent common mistakes and provide safe exits for destructive actions (Required fields are marked; delete or irreversible operations require confirmation and offer “Undo” or restore for ≥ 10 seconds where feasible). |
 | **UR-07** | The default language shall be Spanish (Colombia), with domain terms aligned to football and administration (as an example: “Jugador”, “Estado de pago”). 100% of end-user strings appear in Spanish; no mixed English placeholders in the shipped UI; date/currency localized (DD/MM/YYYY, COP formatting). |
-| **UR-08** | News, tournaments, blogs, and static pages shall use readable typography and layout. |
+| **UR-08** | News, tournaments, blogs, and static pages shall use readable typography, correct orthography, and a clear layout to ensure content is easy to read and understand. |
 
 ## <a id="LDR">3.3. Logical Database Requirements</a>
 
