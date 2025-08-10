@@ -129,18 +129,13 @@ The development of the CEFUSA administrative platform must take into account sev
 | **ID** | **Requirement** |
 |--------|-----------------|
 | **LDR-01** | An **Acudiente** has `idAcudiente`, `tipoDoc`, `identificacion`, `nombre`, `apellidos`, `ciudad`, `direccion`, `telefono`, `correo`, and `tipoRegimen`. |
-| **LDR-02** | `idAcudiente` shall be the **primary key** and unique for each record. |
-| **LDR-03** | `tipoDoc` in **Acudiente** must be one of: `"Cédula de ciudadanía"`, `"Pasaporte"`, `"Otro"`. |
-| **LDR-04** | `tipoRegimen` in **Acudiente** must be either `"Responsable de IVA"` or `"No responsable de IVA"`. |
-| **LDR-05** | A **Jugador** has `idJugador`, `nombre`, `apellido`, `tipoDoc`, `identificacion`, `fechaNacimiento`, `ciudadNacimiento`, `direccion`, `ciudad`, `intitucionE`, `jornadaEntreno`, `enfermedad`, `tipoEnfermedad`, `contraindicacion`, `contactoEmergencia`, `numContacto`, `eps`, `parentesco`, `centroAtencion`, `pdfDocId`, `pdfCertificadoEPS`, and `acudiante` (FK). |
-| **LDR-06** | `idJugador` shall be the **primary key** and unique for each record. |
-| **LDR-07** | `acudiante` in **Jugador** is a **foreign key** referencing `Acudiente.idAcudiente`. |
-| **LDR-08** | `tipoDoc` in **Jugador** must be one of: `"Tarjeta de identidad"`, `"Registro civil"`, `"Pasaporte"`, `"Otro"`. |
-| **LDR-09** | `jornadaEntreno` in **Jugador** must be `"Mañana"` or `"Tarde"`. |
-| **LDR-10** | `enfermedad` and `contraindicacion` in **Jugador** must be `"Sí"` or `"No"`. |
-| **LDR-11** | A **Pago** has `idPago`, `fecha`, `descripcion`, `sucursal`, `referencia1`, `referencia2`, `nombre`, `motivo`, `facturaVenta`, `reciboCaja`, `comentario`, and `responsable` (FK). |
-| **LDR-12** | `idPago` shall be the **primary key** and unique for each record. |
-| **LDR-13** | `responsable` in **Pago** is a **foreign key** referencing `Acudiente.idAcudiente`. |
+| **LDR-02** | `tipoDoc` in **Acudiente** must be one of: `"Cédula de ciudadanía"`, `"Pasaporte"`, `"Otro"`. |
+| **LDR-03** | `tipoRegimen` in **Acudiente** must be either `"Responsable de IVA"` or `"No responsable de IVA"`. |
+| **LDR-04** | A **Jugador** has `idJugador`, `nombre`, `apellido`, `tipoDoc`, `identificacion`, `fechaNacimiento`, `ciudadNacimiento`, `direccion`, `ciudad`, `intitucionE`, `jornadaEntreno`, `enfermedad`, `tipoEnfermedad`, `contraindicacion`, `contactoEmergencia`, `numContacto`, `eps`, `parentesco`, `centroAtencion`, `pdfDocId`, `pdfCertificadoEPS`, and `acudiante` (FK). |
+| **LDR-05** | `tipoDoc` in **Jugador** must be one of: `"Tarjeta de identidad"`, `"Registro civil"`, `"Pasaporte"`, `"Otro"`. |
+| **LDR-06** | `jornadaEntreno` in **Jugador** must be `"Mañana"` or `"Tarde"`. |
+| **LDR-07** | `enfermedad` and `contraindicacion` in **Jugador** must be `"Sí"` or `"No"`. |
+| **LDR-08** | A **Pago** has `idPago`, `fecha`, `descripcion`, `sucursal`, `referencia1`, `referencia2`, `nombre`, `motivo`, `facturaVenta`, `reciboCaja`, `comentario`, and `responsable` (FK). |
 
 
 ## <a id= "constr"> 3.4. Constraints </a>
