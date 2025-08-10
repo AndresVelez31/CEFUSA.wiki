@@ -139,6 +139,15 @@ The development of the CEFUSA administrative platform must take into account sev
 
 The design and implementation of the system will be subject to the following constraints:
 
+| **Category** | **Constraint** |
+|--------------|----------------|
+| **Branding and Corporate Identity** | - The web application shall adhere to the existing corporate image of CEFUSA, including the official logo, color palette, typography, and visual style guidelines.<br>- Any user interface elements must maintain visual consistency with the established brand identity. |
+| **Technology Stack** | - The system shall be developed exclusively using Django (Python) for the backend and Bootstrap for the frontend.<br>- The database engine for the initial version shall be SQLite, with the possibility of migration to another relational database system in future phases.<br>- The application must be deployable on a server environment compatible with Django. |
+| **Data Protection and Privacy** | - The system shall comply with data protection regulations applicable in Colombia.<br>- Special care shall be taken when handling personal data of minors, ensuring confidentiality, restricted access, and secure storage.<br>- All data transmissions shall be encrypted using HTTPS. |
+| **Software Development Standards** | - The development process shall follow best practices and coding standards for Python and Django, including PEP 8 compliance.<br>- Version control shall be maintained through GitHub, with proper documentation of commits and features.<br>- The system shall comply with the functional and non-functional requirements defined in this SRS. |
+| **Operational and Accessibility Constraints** | - The system shall be accessible via modern web browsers (latest two versions of Chrome, Firefox, and Edge).<br>- The interface shall be responsive and usable on desktop and mobile devices.<br>- Accessibility best practices (WCAG 2.1 Level AA) shall be considered to ensure inclusive use, including for users with visual impairments. |
+| **Security Constraints** | - The application shall include user authentication and authorization mechanisms.<br>- Passwords shall be stored using secure hashing algorithms.<br>- The system shall prevent unauthorized access through role-based permissions and validation at both client and server levels. |
+
 1. **Branding and Corporate Identity:**
    * The web application shall adhere to the existing corporate image of CEFUSA, including the official logo, color palette, typography, and visual style guidelines.
    * Any user interface elements must maintain visual consistency with the established brand identity.
