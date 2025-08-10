@@ -131,7 +131,7 @@ The development of the CEFUSA administrative platform must take into account sev
 | **LDR-01** | An **Acudiente** has `idAcudiente`, `tipoDoc`, `identificacion`, `nombre`, `apellidos`, `ciudad`, `direccion`, `telefono`, `correo`, and `tipoRegimen`. |
 | **LDR-02** | `tipoDoc` in **Acudiente** must be one of: "Cédula de ciudadanía", "Cédula de extranjería", "Pasaporte", "Permiso especial de permanencia", "Otro". |
 | **LDR-03** | `tipoRegimen` in **Acudiente** must be either `"Responsable de IVA"` or `"No responsable de IVA"`. |
-| **LDR-04** | A **Jugador** has `idJugador`, `nombre`, `apellido`, `tipoDoc`, `identificacion`, `fechaNacimiento`, `ciudadNacimiento`, `direccion`, `ciudad`, `intitucionE`, `jornadaEntreno`, `enfermedad`, `tipoEnfermedad`, `contraindicacion`, `contactoEmergencia`, `numContacto`, `eps`, `parentesco`, `centroAtencion`, `pdfDocId`, `pdfCertificadoEPS`, and `acudiante` (FK). |
+| **LDR-04** | A **Jugador** has `idJugador`, `nombre`, `apellido`, `tipoDoc`, `identificacion`, `fechaNacimiento`, `ciudadNacimiento`, `direccion`, `ciudad`, `intitucionE`, `jornadaEntreno`, `enfermedad`, `tipoEnfermedad`, `contraindicacion`, `contactoEmergencia`, `numContacto`, `eps`, `parentesco`, `centroAtencion`, `pdfDocId`, `pdfCertificadoEPS`, and `acudiente` (FK). |
 | **LDR-05** | `tipoDoc` in **Jugador** must be one of: "Cédula de ciudadanía", "Tarjeta de identidad", "Registro civil", "Pasaporte", "Tarjeta especial de permanencia", "Tarjeta de extranjería". |
 | **LDR-06** | `jornadaEntreno` in **Jugador** must be `"Mañana"` or `"Tarde"`. |
 | **LDR-07** | `enfermedad` and `contraindicacion` in **Jugador** must be `"Sí"` or `"No"`. |
