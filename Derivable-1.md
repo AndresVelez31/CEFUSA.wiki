@@ -124,20 +124,22 @@ The development of the CEFUSA administrative platform must take into account sev
 | **UR-07** | The default language shall be Spanish (Colombia), with domain terms aligned to football and administration (as an example: “Jugador”, “Estado de pago”). 100% of end-user strings appear in Spanish; no mixed English placeholders in the shipped UI; date/currency localized (DD/MM/YYYY, COP formatting). |
 | **UR-08** | News, tournaments, blogs, and static pages shall use readable typography and layout. |
 
-## <a id= "LDR"> 3.3. Logical database requirements </a>
+## <a id="LDR">3.3. Logical Database Requirements</a>
 
 | **ID** | **Requirement** |
 |--------|-----------------|
 | **LDR-01** | An **Acudiente** has `idAcudiente`, `tipoDoc`, `identificacion`, `nombre`, `apellidos`, `ciudad`, `direccion`, `telefono`, `correo`, and `tipoRegimen`. |
-| **LDR-02** | `tipoDoc` in **Acudiente** must be one of: "Cédula de ciudadanía", "Cédula de extranjería" ,"Pasaporte", "Permiso especial de permanencia", "Otro". |
+| **LDR-02** | `tipoDoc` in **Acudiente** must be one of: "Cédula de ciudadanía", "Cédula de extranjería", "Pasaporte", "Permiso especial de permanencia", "Otro". |
 | **LDR-03** | `tipoRegimen` in **Acudiente** must be either `"Responsable de IVA"` or `"No responsable de IVA"`. |
 | **LDR-04** | A **Jugador** has `idJugador`, `nombre`, `apellido`, `tipoDoc`, `identificacion`, `fechaNacimiento`, `ciudadNacimiento`, `direccion`, `ciudad`, `intitucionE`, `jornadaEntreno`, `enfermedad`, `tipoEnfermedad`, `contraindicacion`, `contactoEmergencia`, `numContacto`, `eps`, `parentesco`, `centroAtencion`, `pdfDocId`, `pdfCertificadoEPS`, and `acudiante` (FK). |
-| **LDR-05** | `tipoDoc` in **Jugador** must be one of: "Cédula de ciudadanía","Tarjeta de identidad", "Registro civil", "Pasaporte" ,"Tarjeta especial de permanencia", "Tarjeta de extranjería". |
+| **LDR-05** | `tipoDoc` in **Jugador** must be one of: "Cédula de ciudadanía", "Tarjeta de identidad", "Registro civil", "Pasaporte", "Tarjeta especial de permanencia", "Tarjeta de extranjería". |
 | **LDR-06** | `jornadaEntreno` in **Jugador** must be `"Mañana"` or `"Tarde"`. |
-| **LDR-7** | `enfermedad` and `contraindicacion` in **Jugador** must be `"Sí"` or `"No"`. |
-| **LDR-8** | A **Pago** has `idPago`, `fecha`, `descripcion`, `sucursal`, `referencia1`, `referencia2`, `nombre`, `motivo`, `facturaVenta`, `reciboCaja`, `comentario`, and `responsable` (FK). |
-| **LDR-9** | Each **Acudiente** may be linked to multiple **Jugadores** and multiple **Pagos**, but each **Jugador** and **Pago** must reference exactly one **Acudiente**. |
-| **LDR-10** | The database must be capable of storing and efficiently managing approximately 300 records per table without degradation of performance. |
+| **LDR-07** | `enfermedad` and `contraindicacion` in **Jugador** must be `"Sí"` or `"No"`. |
+| **LDR-08** | A **Pago** has `idPago`, `fecha`, `descripcion`, `sucursal`, `referencia1`, `referencia2`, `nombre`, `motivo`, `facturaVenta`, `reciboCaja`, `comentario`, and `responsable` (FK). |
+| **LDR-09** | Relationship: **Acudiente** ↔ **Jugador** — Each **Acudiente** may be linked to multiple **Jugadores**, but each **Jugador** must reference exactly one **Acudiente**. |
+| **LDR-10** | Relationship: **Acudiente** ↔ **Pago** — Each **Acudiente** may be linked to multiple **Pagos**, but each **Pago** must reference exactly one **Acudiente**. |
+| **LDR-11** | The **Pago** table is expected to have the highest frequency of operations compared to other tables, requiring efficient indexing for performance. |
+| **LDR-12** | The database must be capable of storing and efficiently managing approximately 300 records per table without degradation of performance. |
 
 
 ## <a id= "constr"> 3.4. Constraints </a>
