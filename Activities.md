@@ -67,6 +67,6 @@
 | FR19 | IF the user presses the “Forgot your password?” link in the login page THEN THE SYSTEM SHOULD BE ABLE TO SEND the current password TOWARDS the user’s email WITHIN 1 minute. | Must     |
 | FR20 | The system could provide users with the ability to log out the web application within 2 seconds. | Could    |
 
-## 4. Elevator Pitch
+## 5. Elevator Pitch
 
 **[Go back to main page](Home)**
