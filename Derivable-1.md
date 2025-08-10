@@ -66,22 +66,21 @@ The development of the CEFUSA administrative platform must take into account sev
 
 ## Technical Dependencies
 
-| **#**      | **Source**| **URL** |**Description**|
+| **#**      | **Source**| **URL** |**description**|
 |---------|-------------|----------|---------------|
 | 1 | **Django Generic Views** | docs.djangoproject.com | Base for the BackEnd operations |
 | 2 | **Bootstrap 5 Components** | getbootstrap.com | User Interface styling |
 | 3 | **SQLite** | sqlite.org | Data base functionalities | 
 | 4 | **HTML** | developer.mozilla.org/en-US/docs/Web/HTML | Structure of the user views |
 | 5 | **CSS** | developer.mozilla.org/en-US/docs/Web/CSS | Decoration of the user views |
-| 6 | **Django CSRF Protection** | docs.djangoproject.com | Basic security |
+| 6 | **Django CSRF Protection** | docs.djangoproject.com | basic security |
 
 ## External resources
 
-| **#**      | **Source**| **URL** |**Description**|
+| **#**      | **Source**| **URL** |**description**|
 |------------|-----------|----------|--------------|
-| 1 | **Whatsapp** |whatsapp.com | Logo link to chat with the organization |
-| 2 | **OpenAI** | openai.com | Smarter recommendations and automatization.  |
-| 3 | **Paola V** | https://hal.archives-ouvertes.fr/hal-02502411 | Template for the specification of requirements in semi-structured natural language |
+| 1 | **Whatsapp** |whatsapp.com | logo link to chat with the organization |
+| 2 | **OpenAI** | openai.com | smarter recommendations and automatization.  |
 
 # <a id= "SR"> 3. Specific requirements </a>
 
@@ -89,7 +88,7 @@ The development of the CEFUSA administrative platform must take into account sev
 
 |    **ID**      | **Requirement**| **Priority**|
 |---------|-------------|----------|
-| _**FN-01**_ | The system shall display a login page to complete the users authentication within 5 seconds under normal conditions. | MUST |
+| **FN-01** | The system shall display a login page to complete the users authentication within 5 seconds under normal conditions. | MUST |
 | **FN-02** | The system could display general CEFUSA's Information (tournaments, match day, social media, contact, photos, etc.) for it's users with a maximum charging time of 3 seconds. | COULD |
 | **FN-03** | The system could provide administrators with the ability to post CEFUSA's general information (tournaments, match days, etc) in the home page with a maximum uploading time of 4 seconds. | COULD |
 | **FN-04** | The system shall provide administrators with the ability to update users information (name, ID, phone number, email, birth date, address, etc.) with a maximum charging time of 3 seconds. | MUST |
@@ -131,11 +130,11 @@ The development of the CEFUSA administrative platform must take into account sev
 
 | **ID**| **Requirement**|
 |---------|-------------|
-| **LR-01** | The system shall be able to store detailed information from each user (players) such as full name, medical notes, contact information, and training category. Each user record shall have a unique ID to ensure data integrity. |
-| **LR-02** | During system operation, access to restricted information shall be controlled based on the user's role, where administrators must be able to view all user information including payment records. Coaches should only access player information from their assigned training groups, and guardians should be able to view information from their own children and billing information. |
-| **LR-03** | All user passwords stored in the database shall be encrypted to safeguard important user data, avoiding unauthorized access. |
-| **LR-04** | The system shall provide defined relationships between entities to ensure secure and organized data access. For example, players must be linked to guardians and training groups. These relationships will be handled using primary and foreign keys. |
-| **LR-05** | The system shall be able to support simultaneous access from different user roles (administrators, coaches, guardians, and players) ensuring data consistency and preventing data corruption. |
+| **LDR-01** |  |
+| **LDR-02** |  |
+| **LDR-03** |  |
+| **LDR-04** |  |
+| **LDR-05** |  |
 
 
 ## <a id= "constr"> 3.4. Constraints </a>
