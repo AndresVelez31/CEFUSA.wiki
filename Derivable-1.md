@@ -157,15 +157,7 @@ The design and implementation of the system will be subject to the following con
 
 # <a id= "video"> 4. Video </a>
 
-Add the link to the video, ensuring access: YouTube, Vimeo.
-All members must appear in the video.
-Video length: minimum 5 minutes - maximum 7 minutes.
-Content of the video:
- Name of project or team.
- Problem / opportunity / need.
- Team members.
- Proposed solution (explain your value proposal).
- Top 12 functional requirements (prioritization activity must be done first).
+https://youtu.be/LNTas39z1hA
 
 # <a id= "PM"> 5. Project management </a>
 
