@@ -22,6 +22,6 @@
 3. [Requirements Priorization](Requirements-Priorization)
 4. [Functional Requirements](Functional-Requirements)
 5. [Elevator Pitch]
-(Elevetor-Pitch)
+
 
 
