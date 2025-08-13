@@ -68,6 +68,6 @@
 | FR20 | The system could provide users with the ability to log out the web application within 2 seconds. | Could    |
 
 ## 5. Elevator Pitch
-Imagine losing all your work in a merge. That’s the risk CEFUSA Corporation faces with its current manual system, slow, error-prone, and insecure. Our solution is a powerful web application that automates processes, streamlines information management, and ensures faster, safer, and more accessible operations. The result? Better performance, fewer errors, and greater accessibility, empowering the business to focus on growth instead of drowning in paperwork.
+Imagine losing all your work in a merge. That’s the risk CEFUSA Corporation faces with its current manual system, slow, error-prone, and insecure. But don't worry Team Cefusa digital has de answer: a powerful web application that automates processes, streamlines information management, and ensures faster, safer, and more accessible operations. The result? Better performance, fewer errors, and greater accessibility, empowering the business to focus on growth instead of drowning in paperwork.
 
 **[Go back to main page](Home)**
