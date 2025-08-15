@@ -9,7 +9,7 @@
 ---
 1. [Weekly Meetings](https://github.com/AndresVelez31/CEFUSA/wiki/Weeklys)
    
-2. [Retrospectives:](https://github.com/AndresVelez31/CEFUSA/wiki/Retrospectives)
+2. [Retrospectives](https://github.com/AndresVelez31/CEFUSA/wiki/Retrospectives)
 
 **Activities**
 ---
