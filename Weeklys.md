@@ -35,3 +35,12 @@
 | **Andres Felipe Velez Alvarez** | I did all my requirements for the first sprint and tested that the features were working correctly | I had a lot of issues with the front-end/html/js but despite all this i could finish  |  This week we are going to do the retrospective and begin with the second sprint                          |
 | **Sara Hurtado**                |   I corrected some requirements and start working on the first deliverable where I was in charge of everything related in the requirements.   | We had to correct some requirements from the deliverable based on the professor’s feedback, so I feel like this is something I find challenging.                           |  We have tu continue with the development of the proyect and model de structure of the database                          |
    
+
+# Weekly 5
+
+| **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
+|---------------------------------|---------------------------------|---------------------------|---------------------------|
+| **Sebastian Salazar Henao**     |                                 |                           |                           |
+| **Simon Mazo Gomez**            |                                 |                           |                           |
+| **Andres Felipe Velez Alvarez** |                                 |                           |                           |
+| **Sara Hurtado**                |                                 |                           |                           |
