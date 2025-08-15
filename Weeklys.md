@@ -43,4 +43,4 @@
 | **Sebastian Salazar Henao**     |                                 |                           |                           |
 | **Simon Mazo Gomez**            |                                 |                           |                           |
 | **Andres Felipe Velez Alvarez** |                                 |                           |                           |
-| **Sara Hurtado**                |                                 |                           |                           |
+| **Sara Hurtado**                | I completed the requierment create payments in the code. And also made the elevetor pitch   | Its was complicated making de pop ups and implement the urls.                          |  this week we are planing to start developing the sprint 2.                         |
