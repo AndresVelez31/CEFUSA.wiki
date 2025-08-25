@@ -41,6 +41,6 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |                                 |                           |                           |
-| **Simon Mazo Gomez**            |                                 |                           |                           |
+| **Simon Mazo Gomez**            |             Last week i implemented the requirement that was left (update payments), and completed sprint 1 along with the team, that includes the retrospective of it.                    |     We have to implement the feedback the teacher gave us on the first derivable           |               Start with spring 2, and all the activities that it includes            |
 | **Andres Felipe Velez Alvarez** |                                 |                           |                           |
 | **Sara Hurtado**                | I completed the requierment create payments in the code. And also made the elevetor pitch   | Its was complicated making de pop ups and implementing the urls.                          |  this week we are planing to start developing the sprint 2.                         |
