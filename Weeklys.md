@@ -1,4 +1,4 @@
-# Weekly 1
+# Weekly 1 (21-07-2025)
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------|
@@ -7,7 +7,7 @@
 | **Andres Felipe Velez Alvarez** |                    We searched for a bussiness to work with. We decided to do the project in collaboration with CEFUSA. We designed our product vision board and the general idea of the web application.              |        At first, we had problems with the main focus of the project, but after a few hours of meetings we ended up having a clear idea.                    |                For the next week, we're going to work specially in the requirements and the prioritization, thus aiming to the primary functionalities of the web application.            |
 | **Sara Hurtado**                |                    We designed the product visual board following the instruction given by the teacher.              |             It was hard to define the requirments               |              We are planning to define correctly the requirments but also following the MoSCoW to decide in which sprint we will work the requirments.              |
 
-# Weekly 2
+# Weekly 2 (1-08-2025)
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
@@ -17,7 +17,7 @@
 | **Sara Hurtado** | This week, I worked on the requirements along with the team, where I focused on writing them correctly following the examples provided in class. I completed five requirements. | No, during the weekly we corrected small details. Such as the names of the requirements in the Backlog, making sure they were properly written. | We are planning to continue with the development. |
 
 
-# Weekly 3
+# Weekly 3 (7-08-25)
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------|
@@ -26,7 +26,7 @@
 | **Andres Felipe Velez Alvarez** |                                We began developing the project, improved the requirements, and completed some of the deliverables 1 point |  The structure and purpose of some requirements were poorly defined, so we had to correct them  |    Continue developing the project and complete all requirements for sprint 1                             |
 | **Sara Hurtado**                |   I corrected some requirements and start working on the first deliverable where I was in charge of everything related in the requirements.   | We had to correct some requirements from the deliverable based on the professor’s feedback, so I feel like this is something I find challenging.                           |  We have tu continue with the development of the proyect and model de structure of the database                          |
 
-# Weekly 4
+# Weekly 4 (13-08-2025)
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------|
@@ -36,7 +36,7 @@
 | **Sara Hurtado**                |   I corrected some requirements and start working on the first deliverable where I was in charge of everything related in the requirements.   | We had to correct some requirements from the deliverable based on the professor’s feedback, so I feel like this is something I find challenging.                           |  We have tu continue with the development of the proyect and model de structure of the database                          |
    
 
-# Weekly 5
+# Weekly 5 (22-08-2025)
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
