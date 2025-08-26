@@ -1,7 +1,7 @@
 **Derivables**
 ---
 1. [Derivable 1: Project Definition and Software Requirements Specification](https://github.com/AndresVelez31/CEFUSA/wiki/Derivable-1)
-2. Derivable 2: Solution design and Funcionality preview
+2. [Derivable 2: Solution design and Funcionality preview](https://github.com/AndresVelez31/CEFUSA/wiki/Derivable-2)
 3. Derivable 3: MVP
 4. Derivable 4: MVP + Documentation
 
