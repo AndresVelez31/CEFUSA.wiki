@@ -40,7 +40,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     |                                 |                           |                           |
+| **Sebastian Salazar Henao**     | We finished the sprint N°1, we did the review and the retrospective of the sprint. | We need to know more about git and some django features. | We will do the planning for the sprint 2 and we will start with the development. |
 | **Simon Mazo Gomez**            |             Last week i implemented the requirement that was left (update payments), and completed sprint 1 along with the team, that includes the retrospective of it.                    |     We have to implement the feedback the teacher gave us on the first derivable           |               Start with spring 2, and all the activities that it includes            |
 | **Andres Felipe Velez Alvarez** |                                 |                           |                           |
 | **Sara Hurtado**                | I completed the requierment create payments in the code. And also made the elevetor pitch   | Its was complicated making de pop ups and implementing the urls.                          |  this week we are planing to start developing the sprint 2.                         |
