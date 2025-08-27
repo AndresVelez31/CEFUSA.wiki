@@ -17,7 +17,7 @@
 | **Sara Hurtado** | This week, I worked on the requirements along with the team, where I focused on writing them correctly following the examples provided in class. I completed five requirements. | No, during the weekly we corrected small details. Such as the names of the requirements in the Backlog, making sure they were properly written. | We are planning to continue with the development. |
 
 
-# Weekly 3 (7-08-25)
+# Weekly 3 (7-08-2025)
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|----------------------------------|----------------------------|----------------------------|
