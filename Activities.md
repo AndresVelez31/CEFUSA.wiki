@@ -70,7 +70,9 @@
 ## 5. Elevator Pitch
 Imagine losing  300 records from an Excel database. This is the reality many companies face—and it’s the risk CEFUSA Corporation currently encounters with its manual system: slow, error-prone, and insecure. But don’t worry—Team Cefusa Digital has the solution: a powerful web application that automates processes, streamlines information management, and delivers faster, safer, and more accessible operations. The result? Improved performance, fewer errors, and greater accessibility, empowering the business to focus on growth instead of drowning in paperwork.
 
-## 6. Deplyment Diagram
+## 6. Deployment Diagram
+
+![Drawer Deplyment diagram](https://github.com/user-attachments/assets/f8ee4392-e832-4009-a174-3131567007fd)
 
 ## 7. Components Diagram
 
