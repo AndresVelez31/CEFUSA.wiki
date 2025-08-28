@@ -18,7 +18,8 @@
 4. [Functional Requirements](Functional-Requirements)
 5. [Elevator Pitch](Elevetor-Pitch)
 6. [Deployment Diagram](https://github.com/AndresVelez31/CEFUSA/wiki/Activities#6-deployment-diagram)
-7.
+7.[Components Diagram](https://github.com/AndresVelez31/CEFUSA/wiki/Activities#7-components-diagram)
+8. [Data Model](https://github.com/AndresVelez31/CEFUSA/wiki/Activities#8-data-model)
 
 
 
