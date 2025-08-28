@@ -12,7 +12,7 @@
 
 **Activities**
 ---
-1. [Our Team Members](https://github.com/AndresVelez31/CEFUSA/wiki/Team-Members)
+1. [Working Team](https://github.com/AndresVelez31/CEFUSA/wiki/Activities#1-working-team)
 2. [Product Vision Board](Product-Vision-Board)
 3. [Requirements Priorization](Requirements-Priorization)
 4. [Functional Requirements](Functional-Requirements)
