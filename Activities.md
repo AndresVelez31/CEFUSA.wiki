@@ -76,6 +76,9 @@ Imagine losing  300 records from an Excel database. This is the reality many com
 
 ## 7. Components Diagram
 
+<img width="651" height="664" alt="Screenshot 2025-08-28 at 12 43 51 PM" src="https://github.com/user-attachments/assets/fef95848-b2b4-4900-abf9-30873c1f825b" />
+
+
 ## 8. Data Model
 
 **[Go back to main page](Home)**
