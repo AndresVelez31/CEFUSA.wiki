@@ -13,7 +13,7 @@
 **Activities**
 ---
 1. [Working Team](https://github.com/AndresVelez31/CEFUSA/wiki/Activities#1-working-team)
-2. [Product Vision Board](Product-Vision-Board)
+2. [Product Vision Board](https://github.com/AndresVelez31/CEFUSA/wiki/Activities#2-product-vision-board)
 3. [Requirements Priorization](Requirements-Priorization)
 4. [Functional Requirements](Functional-Requirements)
 5. [Elevator Pitch](Elevetor-Pitch)
