@@ -17,7 +17,8 @@
 3. [Requirements Priorization](Requirements-Priorization)
 4. [Functional Requirements](Functional-Requirements)
 5. [Elevator Pitch](Elevetor-Pitch)
-6. [[Deployment Diagram](https://github.com/AndresVelez31/CEFUSA/wiki/Activities#6-deployment-diagram)]
+6. [Deployment Diagram](https://github.com/AndresVelez31/CEFUSA/wiki/Activities#6-deployment-diagram)
+7.
 
 
 
