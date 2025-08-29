@@ -49,7 +49,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     | With the planning that we did the last week, we started developing second sprint requirements. In my case, I´m developing delete features. |  At this moment, I'm feeling pretty good with the team work, we are adapating better to the sprint dynamics. |                           |
+| **Sebastian Salazar Henao**     | With the planning that we did the last week, we started developing second sprint requirements. In my case, I´m developing delete features. |  At this moment, I'm feeling pretty good with the team work, we are adapating better to the sprint dynamics. | We are going to maintain the development process. In my case, specifically, I´m gonna finish delete features and I will start with sprint 3 requirements. |
 | **Simon Mazo Gomez**            |                                 |                           |                           |
 | **Andres Felipe Velez Alvarez** |                                 |                           |                           |
 | **Sara Hurtado**                |                                 |                           |                           |
