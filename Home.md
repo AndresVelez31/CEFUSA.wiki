@@ -23,4 +23,4 @@
 
 **Others**
 ---
-1. [Standarization](standarization)
+1. [Standarization](https://github.com/AndresVelez31/CEFUSA/wiki/standarization)
