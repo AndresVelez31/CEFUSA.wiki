@@ -15,7 +15,7 @@
 ## <a id="CD"> 1.2. Component diagram </a>
 
 ## <a id="DM"> 1.3 Data Model </a>
-<img width="1028" height="732" alt="image" src="https://github.com/user-attachments/assets/2b20838e-a999-4014-b602-93bd5eebb13e" />
+<img width="1013" height="725" alt="image" src="https://github.com/user-attachments/assets/f55d920d-3729-4c36-b54d-3b68e5090276" />
 
 # <a id="Mockups"> 2. Mockups </a>
 # <a id="Repository"> 3. Repository </a>
