@@ -23,4 +23,4 @@
 
 **Others**
 ---
-1. Standarization
+1. [Standarization]()
