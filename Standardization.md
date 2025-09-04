@@ -9,6 +9,7 @@ _In this wiki section we'll define the correct way of writing names of multiple 
  * PascalCase for classes;
  * SCREAMING_SNAKE_CASE for constants.
 
--> Foreign Keys we
+-> Foreign Keys well be named whit the prefix: fk_
+
 -> We´ll follow the UML notation for diagramming.
 
