@@ -8,5 +8,6 @@
  * snake_case for variables, functions y methods;
  * PascalCase for classes;
  * SCREAMING_SNAKE_CASE for constants.
+
 -> We´ll follow the UML notation for diagramming.
 
