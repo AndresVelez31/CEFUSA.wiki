@@ -1,7 +1,7 @@
 # Section explanation:
 ### In this wiki section we'll define the correct way of writing names of multiple things, in the code, requirements, and charts. So in that way, we get a unified system, organized and uniform
 
-### "rules:"
+### rules:
 
 -> All the names must be in **English** (the UI nop because the page is made for Spanish speakers)
 -> We´ll follow the PEP8 python notation, this is:
