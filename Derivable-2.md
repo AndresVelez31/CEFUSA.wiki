@@ -13,7 +13,7 @@
 # <a id="Architecture"> 1. Architecture and data </a>
 
 ## <a id="DD"> 1.1. Deployment Diagram </a>
-<img width="1297" height="491" alt="DeploymentDiagram" src="https://github.com/user-attachments/assets/244688d7-9c3a-42d1-ac32-b4f59dc09076" />
+<![DA21B797-8BDE-4437-807F-2C6B47A37967_1_201_a](https://github.com/user-attachments/assets/6be2e557-69e2-499f-83b0-ab0394de8d0c)
 
 ## <a id="CD"> 1.2. Component diagram </a>
 
