@@ -53,3 +53,12 @@
 | **Simon Mazo Gomez**            |     Last week my work was mainly based on accomplish the implementation of a couple of usability requirements and teachers corrections such as the size of the page where we print the information      |            Right now, nop; everything is working ripping               | The plan is to start full working on deliverable 2, this includes the template with the specific diagrams and the requirements implementation             |
 | **Andres Felipe Velez Alvarez** |   Last week, my work mainly consisted of figuring out how to implement and develop my requirements for this sprint, as well as learning about deliverable diagrams and starting to make the corresponding ones for the project.                             |  I didn't encounter many problems or obstacles; everything went quite smoothly and easily.                        |  This week, I will try to finish all my requirements and make more progress on the deliverables.              |
 | **Sara Hurtado**                | Last week we were making de planning for sprint 2, modifying de backlog and discussing which we were going to work on, in this case i'm in charge of delete payments.      | Right now, everything is working good                 | Next week the plan is finish the deliverable 2 and advance in the code part for the sprint 2 which in my case is the requirement about delete payments                          |
+
+# Weekly 7 (5-09-2025)
+
+| **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
+|---------------------------------|---------------------------------|---------------------------|---------------------------|
+| **Sebastian Salazar Henao**     |                                 |                           |                           |
+| **Simon Mazo Gomez**            |                                 |                           |                           |
+| **Andres Felipe Velez Alvarez** |                                 |                           |                           |
+| **Sara Hurtado**                |                                 |                           |                           |
