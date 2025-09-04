@@ -11,7 +11,10 @@
 * [5. Project management](#PM)
 
 # <a id="Architecture"> 1. Architecture and data </a>
+
 ## <a id="DD"> 1.1. Deployment Diagram </a>
+<img width="1297" height="491" alt="DeploymentDiagram" src="https://github.com/user-attachments/assets/244688d7-9c3a-42d1-ac32-b4f59dc09076" />
+
 ## <a id="CD"> 1.2. Component diagram </a>
 
 ## <a id="DM"> 1.3 Data Model </a>
