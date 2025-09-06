@@ -54,11 +54,11 @@
 | **Andres Felipe Velez Alvarez** |   Last week, my work mainly consisted of figuring out how to implement and develop my requirements for this sprint, as well as learning about deliverable diagrams and starting to make the corresponding ones for the project.                             |  I didn't encounter many problems or obstacles; everything went quite smoothly and easily.                        |  This week, I will try to finish all my requirements and make more progress on the deliverables.              |
 | **Sara Hurtado**                | Last week we were making de planning for sprint 2, modifying de backlog and discussing which we were going to work on, in this case i'm in charge of delete payments.      | Right now, everything is working good                 | Next week the plan is finish the deliverable 2 and advance in the code part for the sprint 2 which in my case is the requirement about delete payments                          |
 
-# Weekly 7 (5-09-2025)
+# Weekly 7 (6-09-2025)
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |                                 |                           |                           |
 | **Simon Mazo Gomez**            |                                 |                           |                           |
 | **Andres Felipe Velez Alvarez** |                                 |                           |                           |
-| **Sara Hurtado**                |                                 |                           |                           |
+| **Sara Hurtado**                | Last week, I complete the requirement asigned which was delete payments, and also start working on the deliverable 2 | We have some isues with the diagrams which we needed to change |    Finish deliverable 2 to represent it in the review of next week.                      |
