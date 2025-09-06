@@ -61,4 +61,4 @@
 | **Sebastian Salazar Henao**     |                                 |                           |                           |
 | **Simon Mazo Gomez**            |                                 |                           |                           |
 | **Andres Felipe Velez Alvarez** |                                 |                           |                           |
-| **Sara Hurtado**                | Last week, I complete the requirement asigned which was delete payments, and also start working on the deliverable 2 | We have some isues with the diagrams which we needed to change |    Finish deliverable 2 to represent it in the review of next week.                      |
+| **Sara Hurtado**                | Last week, I complete the requirement asigned which was delete payments, and also start working on the deliverable 2 | We have some isues with the diagrams which we  change |    Finish deliverable 2 to represent it in the review of next week.                      |
