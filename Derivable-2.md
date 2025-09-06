@@ -16,7 +16,7 @@
 ![DA21B797-8BDE-4437-807F-2C6B47A37967_1_201_a](https://github.com/user-attachments/assets/6be2e557-69e2-499f-83b0-ab0394de8d0c)
 
 ## <a id="CD"> 1.2. Component diagram </a>
-<img width="3315" height="2253" alt="Diagrama de Componentes drawio (3)" src="https://github.com/user-attachments/assets/5554942d-8200-4038-8af7-8c5ef7468f1d" />
+![Component Diagram](https://github.com/user-attachments/assets/5554942d-8200-4038-8af7-8c5ef7468f1d)
 
 ## <a id="DM"> 1.3 Data Model </a>
 <img width="1016" height="730" alt="image" src="https://github.com/user-attachments/assets/bf08455d-dfb7-4a99-96b7-0da34e6a3cc7" />
