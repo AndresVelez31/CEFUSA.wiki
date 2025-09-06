@@ -18,7 +18,7 @@
 ## <a id="CD"> 1.2. Component diagram </a>
 ![Component Diagram](https://github.com/user-attachments/assets/5554942d-8200-4038-8af7-8c5ef7468f1d)
 
-# DESCRIPTION OF COMPONENT DIAGRAM
+### DESCRIPTION OF COMPONENT DIAGRAM
 
 **user:** First of all, this user application lists CEFUSA players and their guardians with specific details (name, id, etc.). Secondly, user component allows you to search users (players and guardians) by name, identification, city, email, school, etc. Thirdly and finally, this component implements an users CRUD (create, delete, edit).
 
