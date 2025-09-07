@@ -3,8 +3,6 @@
      * [1.1. Deployment Diagram](#DD)
      * [1.2. Component diagram](#CD)
      * [1.3 Data Model](#DM)
-
-
 * [2. Mockups](#Mockups)
 * [3. Repository](#Repository)
 * [4. Video](#Video)
