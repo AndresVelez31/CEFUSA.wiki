@@ -33,7 +33,11 @@ This is a brief description of each component of the web application that we are
 
 ## <a id="DM"> 1.3 Data Model </a>
 <img width="1016" height="730" alt="image" src="https://github.com/user-attachments/assets/bf08455d-dfb7-4a99-96b7-0da34e6a3cc7" />
+
 # <a id="Mockups"> [2. Sketches](https://github.com/AndresVelez31/CEFUSA/blob/main/Sketches.pdf) </a>
+
 # <a id="Repository"> 3. Repository </a>
+
 # <a id="Video"> 4. Video </a>
+
 # <a id= "PM"> 5. Project management </a>
