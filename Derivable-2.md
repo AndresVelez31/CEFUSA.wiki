@@ -43,6 +43,10 @@ This is a brief description of each component of the web application that we are
 
 # <a id="Repository"> 3. Repository </a>
 
+Here you will be able to see:
+- commits from each member.
+- requirements.txt file.
+- README update with instructions about how tu run the web application.
 https://github.com/AndresVelez31/CEFUSA.git
 
 # <a id="Video"> 4. Video </a>
