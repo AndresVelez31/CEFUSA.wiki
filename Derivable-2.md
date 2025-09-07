@@ -36,6 +36,10 @@ This is a brief description of each component of the web application that we are
 
 # <a id="Mockups"> 2. Sketches </a>
 
+### Instrucciones:
+* El sketch está en un archivo PDF ubicado en el repositorio principal del proyecto
+* Es recomendado abrir el link en una pestaña nueva para evitar salirse de la wiki
+* "Scrollear" un poco hacia abajo pues el contenido empieza unas cuantas lineas abajo.
 [PDF con el sketch](https://github.com/AndresVelez31/CEFUSA/blob/main/Sketches.pdf)
 
 # <a id="Repository"> 3. Repository </a>
