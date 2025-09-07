@@ -36,7 +36,7 @@ This is a brief description of each component of the web application that we are
 
 # <a id="Mockups"> 2. Sketches </a>
 
-[PDF con el sketch]((https://github.com/AndresVelez31/CEFUSA/blob/main/Sketches.pdf))
+[PDF con el sketch](https://github.com/AndresVelez31/CEFUSA/blob/main/Sketches.pdf)
 
 # <a id="Repository"> 3. Repository </a>
 
