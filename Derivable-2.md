@@ -24,8 +24,7 @@ External over HTTP: **Bootstrap Server** (UI).
 
 ## <a id="CD"> 1.2. Component diagram </a>
 
-<img width="1207" height="751" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/d2c03ab9-af32-4c08-8e1d-d7cb26db4cad" />
-
+<img alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/d2c03ab9-af32-4c08-8e1d-d7cb26db4cad" />
 ### Description of the Component Diagram
 
 This is a brief description of each component of the web application that we are developing:
@@ -40,7 +39,7 @@ This is a brief description of each component of the web application that we are
 
 
 ## <a id="DM"> 1.3 Data Model </a>
-<img width="1035" height="735" alt="image" src="https://github.com/user-attachments/assets/05869d00-439f-4daa-bdec-2a2a664e14ff" />
+<img alt="image" src="https://github.com/user-attachments/assets/05869d00-439f-4daa-bdec-2a2a664e14ff" />
 
 # <a id="Mockups"> 2. Sketches </a>
 
