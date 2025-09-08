@@ -23,7 +23,8 @@
 External over HTTP: **Bootstrap Server** (UI).
 
 ## <a id="CD"> 1.2. Component diagram </a>
-![Component Diagram](https://github.com/user-attachments/assets/5554942d-8200-4038-8af7-8c5ef7468f1d)
+
+<img width="1207" height="751" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/d2c03ab9-af32-4c08-8e1d-d7cb26db4cad" />
 
 ### Description of the Component Diagram
 
