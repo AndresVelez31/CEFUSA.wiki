@@ -33,7 +33,7 @@ This is a brief description of each component of the web application that we are
 
 - **user:** First of all, this user application lists CEFUSA players and their guardians with specific details (name, id, etc.). Secondly, user component allows you to search users (players and guardians) by name, identification, city, email, school, etc. Thirdly and finally, this component implements an users CRUD (create, delete, edit).
 
-- **core:** This component implements the Home Page, About Page, and the Administrators Log in.
+- **core:** This component implements the Home Page, About Page, and the Administrators Log in and Log out.
 
 - **payment:** This user application lists CEFUSA payments with specific details (date, responsible, amount, id, etc.). Secondly, payment component allows you to search payments by date, id, responsible, etc. Finally, this component implements a payments CRUD (create, delete, edit).
 
