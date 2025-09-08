@@ -81,7 +81,7 @@ Imagine losing  300 records from an Excel database. This is the reality many com
 
 ## 8. Data Model
 
-<img width="1016" height="730" alt="image" src="https://github.com/user-attachments/assets/de71092c-db86-4d4a-be70-ffb7f33806bd" />
+<img width="1035" height="735" alt="image" src="https://github.com/user-attachments/assets/59e04e80-1a28-4a98-95f0-82cd9e1bae48" />
 
 
 **[Go back to main page](Home)**
