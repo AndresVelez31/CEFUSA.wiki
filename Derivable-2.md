@@ -11,7 +11,8 @@
 # <a id="Architecture"> 1. Architecture and data </a>
 
 ## <a id="DD"> 1.1. Deployment Diagram </a>
-![DA21B797-8BDE-4437-807F-2C6B47A37967_1_201_a](https://github.com/user-attachments/assets/6be2e557-69e2-499f-83b0-ab0394de8d0c)
+![A2C38AFA-0223-4FE4-A0B6-43217E22A7B4_1_201_a](https://github.com/user-attachments/assets/f453a658-1b99-4bc2-83bf-3788a121098b)
+
 
 ## <a id="CD"> 1.2. Component diagram </a>
 ![Component Diagram](https://github.com/user-attachments/assets/5554942d-8200-4038-8af7-8c5ef7468f1d)
