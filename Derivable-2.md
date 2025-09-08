@@ -30,7 +30,7 @@ This is a brief description of each component of the web application that we are
 
 
 ## <a id="DM"> 1.3 Data Model </a>
-<img width="1016" height="730" alt="image" src="https://github.com/user-attachments/assets/bf08455d-dfb7-4a99-96b7-0da34e6a3cc7" />
+<img width="1035" height="735" alt="image" src="https://github.com/user-attachments/assets/05869d00-439f-4daa-bdec-2a2a664e14ff" />
 
 # <a id="Mockups"> 2. Sketches </a>
 
