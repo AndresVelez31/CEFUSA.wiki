@@ -79,17 +79,6 @@ Imagine losing  300 records from an Excel database. This is the reality many com
 
 ![Component Diagram](https://github.com/user-attachments/assets/5554942d-8200-4038-8af7-8c5ef7468f1d)
 
-### Description of the Component Diagram
-
-This is a brief description of each component of the web application that we are developing:
-
-- **user:** First of all, this user application lists CEFUSA players and their guardians with specific details (name, id, etc.). Secondly, user component allows you to search users (players and guardians) by name, identification, city, email, school, etc. Thirdly and finally, this component implements an users CRUD (create, delete, edit).
-
-- **core:** This component implements the Home Page, About Page, and the Administrators Log in.
-
-- **payment:** This user application lists CEFUSA payments with specific details (date, responsible, amount, id, etc.). Secondly, payment component allows you to search payments by date, id, responsible, etc. Finally, this component implements a payments CRUD (create, delete, edit).
-
-- **dashboard:** This component implements a dashboard to show some general statistics about users and payments by graphics (income, outcome, number of players, etc.).
 
 ## 8. Data Model
 
