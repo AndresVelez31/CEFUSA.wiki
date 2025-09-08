@@ -13,6 +13,14 @@
 ## <a id="DD"> 1.1. Deployment Diagram </a>
 ![A2C38AFA-0223-4FE4-A0B6-43217E22A7B4_1_201_a](https://github.com/user-attachments/assets/f453a658-1b99-4bc2-83bf-3788a121098b)
 
+**Brief description.**
+- Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
+- The Django project runs on a server (Windows, Linux, macOS).
+- OS tools: **Python 3.12**, **pip**, **Git**. -> * in the diagram represents: On MacOS is pip3
+- Project dependencies from `requirements.txt` : **Django**, **Pillow**, **matplotlib**, **Pandas**.
+- Apps: **Payment**, **Dashboard**, **Core**, **User**.
+- DB: **SQLite3** with entities Payment, Player, Guardian.
+External over HTTP: **Bootstrap Server** (UI).
 
 ## <a id="CD"> 1.2. Component diagram </a>
 ![Component Diagram](https://github.com/user-attachments/assets/5554942d-8200-4038-8af7-8c5ef7468f1d)
