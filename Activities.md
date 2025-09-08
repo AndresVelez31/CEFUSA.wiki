@@ -72,8 +72,7 @@ Imagine losing  300 records from an Excel database. This is the reality many com
 
 ## 6. Deployment Diagram
 
-<img width="1297" height="491" alt="DeploymentDiagram" src="https://github.com/user-attachments/assets/244688d7-9c3a-42d1-ac32-b4f59dc09076" />
-
+![A2C38AFA-0223-4FE4-A0B6-43217E22A7B4_1_201_a](https://github.com/user-attachments/assets/f453a658-1b99-4bc2-83bf-3788a121098b)
 
 ## 7. Components Diagram
 
