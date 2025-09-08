@@ -13,7 +13,7 @@
 ## <a id="DD"> 1.1. Deployment Diagram </a>
 ![A2C38AFA-0223-4FE4-A0B6-43217E22A7B4_1_201_a](https://github.com/user-attachments/assets/f453a658-1b99-4bc2-83bf-3788a121098b)
 
-**Brief description.**
+### **Brief description.**
 - Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
 - The Django project runs on a server (Windows, Linux, macOS).
 - OS tools: **Python 3.12**, **pip**, **Git**. -> * in the diagram represents: On MacOS is pip3
@@ -25,6 +25,7 @@ External over HTTP: **Bootstrap Server** (UI).
 ## <a id="CD"> 1.2. Component diagram </a>
 
 <img alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/d2c03ab9-af32-4c08-8e1d-d7cb26db4cad" />
+
 ### Description of the Component Diagram
 
 This is a brief description of each component of the web application that we are developing:
