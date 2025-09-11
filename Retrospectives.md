@@ -7,6 +7,10 @@
 
 # Retrospective 2
 
+| **1. What should we continue to do (best practices)?** | **2. What should we start doing (process improvements)?** | **3. What should we stop doing (process problems and bottlenecks)?** |
+|----------------------------------|----------------------------|----------------------------|
+| We did a meeting to discuss about this, as we did on sprint 1 the work was pretty good, each member completed and improved the requirements. Also advanced in other requirements and normalize the data base. We worked  better than in sprint 1 because the time distribution was optimal.|  We need to implement better coding practices, improve our code (clean code), because we have a lot of trash code, so many lines are not necessary and they are obstructing the efficiency of our code. | We need to stop wasting time and procrastinate at the moment of work in this and in every project.  |
+
 # Retrospective 3
 
 # Retrospective 4
