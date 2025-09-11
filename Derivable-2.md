@@ -17,7 +17,7 @@
 - Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
 - The Django project runs on a server (Windows, Linux, macOS).
 - OS tools: **Python 3.12**, **pip**, **Git**. -> * in the diagram represents: On MacOS is pip3
-- Project dependencies from `requirements.txt` : **Django**, **Pillow**, **matplotlib**, **Pandas**.
+- Project dependencies from `requirements.txt` : **Django**, **Plotly**, **Pandas**.
 - Apps: **Payment**, **Dashboard**, **Core**, **User**.
 - DB: **SQLite3** with entities Payment, Player, Guardian.
 External over HTTP: **Bootstrap Server** (UI).
