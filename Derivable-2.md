@@ -11,7 +11,9 @@
 # <a id="Architecture"> 1. Architecture and data </a>
 
 ## <a id="DD"> 1.1. Deployment Diagram </a>
-![A2C38AFA-0223-4FE4-A0B6-43217E22A7B4_1_201_a](https://github.com/user-attachments/assets/f453a658-1b99-4bc2-83bf-3788a121098b)
+<img alt="UML DEPLOYMENT DIAGRAM CEFUSA" src="https://github.com/user-attachments/assets/ff3893af-7d81-4856-a0b5-8794044c7fbf" />
+
+
 
 ### **Brief description.**
 - Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
