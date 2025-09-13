@@ -70,4 +70,4 @@
 | **Sebastian Salazar Henao**     |                                 |                           |                           |
 | **Simon Mazo Gomez**            |                                 |                           |                           |
 | **Andres Felipe Velez Alvarez** |                                 |                           |                           |
-| **Sara Hurtado**                | I make some modification on the code of me requirements and also advance on the interface of our proyect (just like the skecth shows it).Also,we made review of sprint 2. | Normalizing the code continue to be a dificult task to complete. | Planing of Sprint 3                        |
+| **Sara Hurtado**                | I make some modification on the code of my requirements and also advance on the interface of our proyect (just like the skecth shows it).Also,we made review of sprint 2. | Normalizing the code continue to be a dificult task to complete. | Planing of Sprint 3                        |
