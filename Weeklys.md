@@ -68,6 +68,6 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |                                 |                           |                           |
-| **Simon Mazo Gomez**            |                                 |                           |                           |
+| **Simon Mazo Gomez**            |  last week, mainly I completed my requirement for this sprint which was the dashboard. Moreover, we prepared and presented the review. And along with the team made the retrospectives .     |                 We have to correct a couple of things that were mentioned by the teacher on the review, that aims to improve the project each time more     |       Implement those mentioned corrections, that includes, normalizing the language in all the frontend. And implementing the branding of CEFUSA                  |
 | **Andres Felipe Velez Alvarez** |                                 |                           |                           |
 | **Sara Hurtado**                | I make some modification on the code of my requirements and also advance on the interface of our proyect (just like the skecth shows it).Also,we made review of sprint 2. | Normalizing the code continue to be a dificult task to complete. | Planing of Sprint 3                        |
