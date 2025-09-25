@@ -77,6 +77,15 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |  |  |  |
-| **Simon Mazo Gomez**            |     |                  |                        |
-| **Andres Felipe Velez Alvarez** |    |                     |              |
-| **Sara Hurtado**                |  |  |                        |
+| **Simon Mazo Gomez**            |  |  |  |
+| **Andres Felipe Velez Alvarez** |  |  |  |
+| **Sara Hurtado**                |  |  |  |
+
+# Weekly 10 (26-09-2025)
+
+| **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
+|---------------------------------|---------------------------------|---------------------------|---------------------------|
+| **Sebastian Salazar Henao**     |  |  |  |
+| **Simon Mazo Gomez**            |  |  |  |
+| **Andres Felipe Velez Alvarez** |  |  |  |
+| **Sara Hurtado**                |  |  |  |
