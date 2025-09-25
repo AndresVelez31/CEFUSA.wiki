@@ -71,3 +71,12 @@
 | **Simon Mazo Gomez**            |  last week, mainly I completed my requirement for this sprint which was the dashboard. Moreover, we prepared and presented the review. And along with the team made the retrospectives .     |                 We have to correct a couple of things that were mentioned by the teacher on the review, that aims to improve the project each time more     |       Implement those mentioned corrections, that includes, normalizing the language in all the frontend. And implementing the branding of CEFUSA                  |
 | **Andres Felipe Velez Alvarez** |   Last week, I completed the code normalization, as well as my requirements for this sprint, which was the login system, but I also did the logout and the incorrect credentials message. |  I had some problems merging the branches and getting a final version of the application with all the features working together.                      |  For this week, we have to implement the improvements indicated by the professor and plan sprint 3.                     |
 | **Sara Hurtado**                | I make some modification on the code of my requirements and also advance on the interface of our proyect (just like the skecth shows it).Also,we made review of sprint 2. | Normalizing the code continue to be a dificult task to complete. | Planing of Sprint 3                        |
+
+# Weekly 9 (19-09-2025)
+
+| **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
+|---------------------------------|---------------------------------|---------------------------|---------------------------|
+| **Sebastian Salazar Henao**     |  |  |  |
+| **Simon Mazo Gomez**            |     |                  |                        |
+| **Andres Felipe Velez Alvarez** |    |                     |              |
+| **Sara Hurtado**                |  |  |                        |
