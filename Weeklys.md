@@ -77,7 +77,7 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |  |  |  |
-| **Simon Mazo Gomez**            |  |  |  |
+| **Simon Mazo Gomez**            | Last week, we mainly planned the 3rd sprint, prioritizing requirements and goals. Furthermore, i learned a couple of useful thing through the workshop 3 | We have missing the implementation of the corrections that the teacher made during the sprint 2 | Work on those corrections, and start the implementation of the requirements that I have assigned for sprint 3 |
 | **Andres Felipe Velez Alvarez** |  |  |  |
 | **Sara Hurtado**                |  |  |  |
 
@@ -86,6 +86,6 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |  |  |  |
-| **Simon Mazo Gomez**            |  |  |  |
+| **Simon Mazo Gomez**            | Last week we got the mark manual of CEFUSA, which is important to accomplish non functional requirements mostly related to usability. Also, we had a "review" with another team to see those things in wich the application is failing and could improve, as well mostly related with usability | right now, I think I am good | Implement those usability suggestions, and still working on sprint 3 |
 | **Andres Felipe Velez Alvarez** |  |  |  |
 | **Sara Hurtado**                |  |  |  |
