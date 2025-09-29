@@ -85,7 +85,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     |  |  |  |
+| **Sebastian Salazar Henao**     | We focused the last week on those usability and accessibility requirements that CEFUSA's web applications needs, so we concentrate on those issues and failures that our App has, and we created a plan for improve them. | I'd say that the blockers in this week and in the last one were the usability and accesibility requirements that we need to fix and implement, we need to solve them. | The plan for the following week is to finish the requirements of the third sprint, continue with the remaining requirements and improve some aspects of the app that are blocking the correct functionality of it. |
 | **Simon Mazo Gomez**            | Last week we got the mark manual of CEFUSA, which is important to accomplish non functional requirements mostly related to usability. Also, we had a "review" with another team to see those things in wich the application is failing and could improve, as well mostly related with usability | right now, I think I am good | Implement those usability suggestions, and still working on sprint 3 |
 | **Andres Felipe Velez Alvarez** |  |  |  |
 | **Sara Hurtado**                |  |  |  |
