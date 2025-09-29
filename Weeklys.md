@@ -76,7 +76,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     |  |  |  |
+| **Sebastian Salazar Henao**     | Last week we did the planning of the third sprint and we thought on the future of the project, analyzing the functionality of the entire App and it´s applications when we delivered it to CEFUSA, this because we want to create an app that actually works and CEFUSA use. | Currently and personally, I'm good, we didn´t have blockers in this week.  | The plan for the following week is actually start with the development of the remaining requirements and improve the frontend of the web Application. |
 | **Simon Mazo Gomez**            | Last week, we mainly planned the 3rd sprint, prioritizing requirements and goals. Furthermore, i learned a couple of useful thing through the workshop 3 | We have missing the implementation of the corrections that the teacher made during the sprint 2 | Work on those corrections, and start the implementation of the requirements that I have assigned for sprint 3 |
 | **Andres Felipe Velez Alvarez** |  |  |  |
 | **Sara Hurtado**                |  |  |  |
