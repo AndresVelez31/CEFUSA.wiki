@@ -97,4 +97,4 @@
 | **Sebastian Salazar Henao**     |  |  |  |
 | **Simon Mazo Gomez**            | |  |  |
 | **Andres Felipe Velez Alvarez** | |  |  |
-| **Sara Hurtado**                | Last week we made the review of sprint 2 and also looking at the delivevrable 3 for this sprint which is focus on MVP| We had some questions which were solved by the teacher | Fot next week the plan is start the deliverable and advance on the code of sprint 3|
+| **Sara Hurtado**                | Last week we made the review of sprint 2 and also looking at the delivevrable 3 for this sprint which is focus on MVP| We had some questions which were solved by the teacher | For next week the plan is to start the deliverable and advance on the code of sprint 3|
