@@ -6,7 +6,7 @@
 * [2. Corporate image](#branding)
 * [3. Repository](#Repository)
 * [4. Video](#Video)
-* [5. Project management](#PM)
+* [5. Project management](#PM) 
 
 # <a id="Architecture"> 1. Architecture and data </a>
 
@@ -44,8 +44,12 @@ Note: the implementation of the requirements for 3rd sprint didn't changed the D
 
 # <a id="branding"> 2. Corporate Image </a>
 
-MANUAL DE MARCA.pdf
-
+<img width="1303" height="867" alt="Screenshot 2025-10-14 at 12 04 14 PM" src="https://github.com/user-attachments/assets/138ffcc4-e821-459d-a6ae-fac6e96044df" />
+<img width="1302" height="867" alt="Screenshot 2025-10-14 at 12 04 27 PM" src="https://github.com/user-attachments/assets/726407c0-e899-4646-8889-ea28c084e704" />
+<img width="1302" height="869" alt="Screenshot 2025-10-14 at 12 04 37 PM" src="https://github.com/user-attachments/assets/ea4bb341-a25f-4f35-9e62-5563a7eaf5f5" />
+<img width="1300" height="870" alt="Screenshot 2025-10-14 at 12 04 46 PM" src="https://github.com/user-attachments/assets/fc8a221e-3aba-4f23-8de4-895c7c9b34f5" />
+<img width="1301" height="867" alt="Screenshot 2025-10-14 at 12 04 56 PM" src="https://github.com/user-attachments/assets/6c808ed3-65fa-415c-9a6b-d43b3b8dc02e" />
+<img width="1300" height="868" alt="Screenshot 2025-10-14 at 12 05 18 PM" src="https://github.com/user-attachments/assets/bd370b68-b525-4f30-b8b9-f9e83a96a202" />
 
 # <a id="Repository"> 3. Repository </a>
 
