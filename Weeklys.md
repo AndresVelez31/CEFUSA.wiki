@@ -95,6 +95,6 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |  |  |  |
-| **Simon Mazo Gomez**            | Last week i developed and finish my requirement that consisted in a User Management upon the login  |  | The changes on the user's and roles are not being saved on the repository. Migrations on DB required | Correct the mistakes and start finish on the deliverable itself
+| **Simon Mazo Gomez**            | Last week i developed and finish my requirement that consisted in a User Management upon the login  |   The changes on the user's and roles are not being saved on the repository. Migrations on DB required | Correct the mistakes and start finish on the deliverable itself |
 | **Andres Felipe Velez Alvarez** | |  |  |
 | **Sara Hurtado**                | Last week we made the review of sprint 2 and also looking at the delivevrable 3 for this sprint which is focus on MVP| We had some questions which were solved by the teacher | For next week the plan is to start the deliverable and advance on the code of sprint 3|
