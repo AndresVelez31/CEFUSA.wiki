@@ -13,7 +13,7 @@
 ## <a id="DD"> 1.1. Deployment Diagram </a>
 
 
-### **Brief description updated.**
+### **Brief description (Updated).**
 - Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
 - The Django project runs on a server (Windows, Linux, macOS).
 - OS tools: **Python 3.12**, **pip**, **Git**. -> * in the diagram represents: On MacOS is pip3
