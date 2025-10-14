@@ -44,6 +44,8 @@ Note: the implementation of the requirements for 3rd sprint didn't changed the D
 
 # <a id="branding"> 2. Corporate Image </a>
 
+MANUAL DE MARCA.pdf
+
 
 # <a id="Repository"> 3. Repository </a>
 
