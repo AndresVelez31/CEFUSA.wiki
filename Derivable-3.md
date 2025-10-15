@@ -39,7 +39,7 @@ External over HTTP: **Bootstrap Server** (UI).
 
 ### Description of the Component Diagram (Updated)
 
-<img width="3783" height="2256" alt="Diagrama de Componentes" src="https://github.com/user-attachments/assets/5344e8c5-d675-4dcf-a869-0905583d9259" />
+<img alt="Diagrama de Componentes" src="https://github.com/user-attachments/assets/5344e8c5-d675-4dcf-a869-0905583d9259" />
 
 
 This is a brief description of each component of the web application that we are developing:
