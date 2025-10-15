@@ -94,7 +94,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     |  |  |  |
+| **Sebastian Salazar Henao**     | Last Week I completed the development of my requirement for this Sprint, I created the possibility of export the data of the dashboard in different formats, such as PDF or .xlsx. | For this Sprint, everything is alright. | The plan for the following week is to keep advanced in some improvements of the Web Application, to finish the review, create the retrospective and if is possible, to advance in the development. |
 | **Simon Mazo Gomez**            | Last week i developed and finish my requirement that consisted in a User Management upon the login  |   The changes on the user's and roles are not being saved on the repository. Migrations on DB required | Correct the mistakes and start finish on the deliverable itself |
 | **Andres Felipe Velez Alvarez** | |  |  |
 | **Sara Hurtado**                | Last week we made the review of sprint 2 and also looking at the delivevrable 3 for this sprint which is focus on MVP| We had some questions which were solved by the teacher | For next week the plan is to start the deliverable and advance on the code of sprint 3|
