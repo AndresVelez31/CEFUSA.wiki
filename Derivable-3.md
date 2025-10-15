@@ -12,12 +12,24 @@
 
 ## <a id="DD"> 1.1. Deployment Diagram </a>
 
+<img alt="UML Deployment Diagram_ CEFUSA (2)" src="https://github.com/user-attachments/assets/276a76a0-02ab-473a-9916-6ffe1d80694c" />
 
 ### **Brief description (Updated).**
 - Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
 - The Django project runs on a server (Windows, Linux, macOS).
 - OS tools: **Python 3.12**, **pip**, **Git**. -> * in the diagram represents: On MacOS is pip3
-- Project dependencies from `requirements.txt` : **Django**, **Plotly**, **Pandas**.
+- Project dependencies from `requirements.txt` : **Django**, **Plotly**, **Pandas**. 
+    
+  >   The **Only** change made from the older version are the libraries:
+    
+    The new libraries are: 
+    * **reportlab**
+    * **kaleido**
+    * **matplotlib**
+    * **Pillow**
+    * **openpyxl**
+
+
 - Apps: **Payment**, **Dashboard**, **Core**, **User**.
 - DB: **SQLite3** with entities Payment, Player, Guardian.
 External over HTTP: **Bootstrap Server** (UI).
