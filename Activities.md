@@ -76,7 +76,7 @@ Imagine losing  300 records from an Excel database. This is the reality many com
 
 ## 7. Components Diagram
 
-<img alt="Diagrama de Componentes drawio (1)" src="https://github.com/user-attachments/assets/72e217eb-ae62-4e99-813b-d025f4032dc2" />
+<img alt="Diagrama de Componentes" src="https://github.com/user-attachments/assets/5344e8c5-d675-4dcf-a869-0905583d9259" />
 
 ## 8. Data Model
 
