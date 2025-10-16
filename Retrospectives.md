@@ -13,4 +13,8 @@
 
 # Retrospective 3
 
+| **1. What should we continue to do (best practices)?** | **2. What should we start doing (process improvements)?** | **3. What should we stop doing (process problems and bottlenecks)?** |
+|----------------------------------|----------------------------|----------------------------|
+| | |  |
+
 # Retrospective 4
