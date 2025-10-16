@@ -98,3 +98,12 @@
 | **Simon Mazo Gomez**            | Last week i developed and finish my requirement that consisted in a User Management upon the login  |   The changes on the user's and roles are not being saved on the repository. Migrations on DB required | Correct the mistakes and start finish on the deliverable itself |
 | **Andres Felipe Velez Alvarez** | Last week, I worked on my requirement and the derivable. In the meeting with the teacher we changed the approach to the password recovery requirement due to some issues with Django account management.| Now, the password recovery will not send the password by email, but instead the system will request a new password. This way is more secure and similar to current applications in the real world. | For this week I will finish my requirement and adjust the deployment diagram with the new things implemented. |
 | **Sara Hurtado**                | Last week we made the review of sprint 2 and also looking at the delivevrable 3 for this sprint which is focus on MVP| We had some questions which were solved by the teacher | For next week the plan is to start the deliverable and advance on the code of sprint 3|
+
+# Weekly 12 (17-10-2025)
+
+| **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
+|---------------------------------|---------------------------------|---------------------------|---------------------------|
+| **Sebastian Salazar Henao**     | |  |  |
+| **Simon Mazo Gomez**            | |  |  |
+| **Andres Felipe Velez Alvarez** | |  |  |
+| **Sara Hurtado**                | |  |  |
