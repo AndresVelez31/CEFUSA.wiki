@@ -103,7 +103,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     | |  |  |
+| **Sebastian Salazar Henao**     | The last week we focus on fix some issues on the code and some merge conflicts. Besides, we completed the derivable and prepared the review. | I didn´t have issues or blockers in the last week. | My idea is to start with the last sprint and do the planning. |
 | **Simon Mazo Gomez**            | Last week my focus was on finish the deliverable itself, and to prepare everything for the review. Including the full completion of my requirement along with CEFUSA branding  | none, we have to do the close ceremony and the planning for sprint 4 | Do the retrospective and the planning of sprint 4 and start developing |
 | **Andres Felipe Velez Alvarez** | |  |  |
 | **Sara Hurtado**                | |  |  |
