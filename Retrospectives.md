@@ -15,7 +15,7 @@
 
 | **1. What should we continue to do (best practices)?** | **2. What should we start doing (process improvements)?** | **3. What should we stop doing (process problems and bottlenecks)?** |
 |----------------------------------|----------------------------|----------------------------|
-| | |  |
+| This sprint demonstrated a significant improvement in our teamwork and development process. We successfully reduced the number of issues and blockers, leading to a more predictable and efficient workflow. A key indicator of this success is the state of our repository, which is now well-organized and no longer chaotic. The team agrees that the current working model is effective and we should continue these practices to maintain our positive motivation. | we should introduce a formal code review process. This means that all code changes should be reviewed by at least one other team member before being merged. This will help us maintain our code quality, share knowledge more effectively, and identify potential issues early on. Implementing this will ensure we continue to improve and keep our codebase in the clean state we have now achieved.| We must stop postponing complex tasks and cramming work into the final days of the sprint. This last minute rush creates unnecessary stress, increases the risk of bugs, and undermines our improved teamwork. |
 
 # Retrospective 4
 
