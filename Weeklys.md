@@ -115,4 +115,4 @@
 | **Sebastian Salazar Henao**     |  | | |
 | **Simon Mazo Gomez**            |  | | |
 | **Andres Felipe Velez Alvarez** |  | | |
-| **Sara Hurtado**                |  | | |
+| **Sara Hurtado**                | last week we start planing sprint 4 | everithing is okey | start working on the final sprint, in my case the about us session. |
