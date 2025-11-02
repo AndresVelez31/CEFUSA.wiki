@@ -113,11 +113,20 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |  | | |
-| **Simon Mazo Gomez**            |  | | |
+| **Simon Mazo Gomez**            | last week, along with the team, the planning for the last sprint was done. By completing this sprint the full project should be completely done. | Not really, everything is working as planned | Start with the implementation of my requirement for this sprint with is create a direct link to Cefusa's WhatsAp. |
 | **Andres Felipe Velez Alvarez** |  | | |
 | **Sara Hurtado**                | last week we start planing sprint 4 | everithing is okey | start working on the final sprint, in my case the about us session. |
 
 # Weekly 14 (31-10-2025)
+
+| **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
+|---------------------------------|---------------------------------|---------------------------|---------------------------|
+| **Sebastian Salazar Henao**     |  | | |
+| **Simon Mazo Gomez**            | fully completed the requirement that i got for this sprint: WhatsApp direct link through an wpp icon  | Nope, in this moment all's fine | Work on the deliverable 4 itself to complete the lecture in all ways. |
+| **Andres Felipe Velez Alvarez** |  | | |
+| **Sara Hurtado**                |  | | |
+
+# Weekly 15 (07-11-2025)
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
