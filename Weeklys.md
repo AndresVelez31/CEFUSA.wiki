@@ -116,3 +116,12 @@
 | **Simon Mazo Gomez**            |  | | |
 | **Andres Felipe Velez Alvarez** |  | | |
 | **Sara Hurtado**                | last week we start planing sprint 4 | everithing is okey | start working on the final sprint, in my case the about us session. |
+
+# Weekly 14 (31-10-2025)
+
+| **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
+|---------------------------------|---------------------------------|---------------------------|---------------------------|
+| **Sebastian Salazar Henao**     |  | | |
+| **Simon Mazo Gomez**            |  | | |
+| **Andres Felipe Velez Alvarez** |  | | |
+| **Sara Hurtado**                |  | | |
