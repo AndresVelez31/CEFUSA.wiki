@@ -124,7 +124,7 @@
 | **Sebastian Salazar Henao**     |  | | |
 | **Simon Mazo Gomez**            | fully completed the requirement that i got for this sprint: WhatsApp direct link through an wpp icon  | Nope, in this moment all's fine | Work on the deliverable 4 itself to complete the lecture in all ways. |
 | **Andres Felipe Velez Alvarez** |  | | |
-| **Sara Hurtado**                |  | | |
+| **Sara Hurtado**                | I fullfit the requirement assigned to be during this Sprint, which is the About Us page.| everything is fine. | Work on the deliverable 4. |
 
 # Weekly 15 (07-11-2025)
 
