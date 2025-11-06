@@ -1,16 +1,22 @@
 # Table of Contents
-* [1. Architecture and data updated](#Architecture)
-     * [1.1. Deployment Diagram](#DD)
-     * [1.2. Component diagram](#CD)
-     * [1.3 Data Model](#DM)
-* [2. Corporate image](#branding)
-* [3. Repository](#Repository)
-* [4. Video](#Video)
-* [5. Project management](#PM) 
+* [1. Project Requirements](#Requirements)
+* [2. System Design](#Architecture)
+     * [2.1. Deployment view](#DD)
+     * [2.2. Implementación view](#CD)
+     * [2.3 Data Model](#DM)
+* [3. Usability analysis](#branding)
+* [4. Repository](#Repository)
+* [5. Video](#Video)
+* [6. Project management](#PM) 
+     * [6.1. Backlog](#B)
+     * [6.2. Weekly Meeting](#WM)
+     * [6.3 Restrospective](#R)
 
-# <a id="Architecture"> 1. Architecture and data </a>
+# <a id="Requirements"> 1. Project Requirements </a>
 
-## <a id="DD"> 1.1. Deployment Diagram </a>
+# <a id="Architecture"> 2. System Design </a>
+
+## <a id="DD"> 2.1. Deployment view </a>
 
 <img alt="UML Deployment Diagram_ CEFUSA (2)" src="https://github.com/user-attachments/assets/276a76a0-02ab-473a-9916-6ffe1d80694c" />
 
@@ -34,7 +40,7 @@
 - DB: **SQLite3** with entities Payment, Player, Guardian.
 External over HTTP: **Bootstrap Server** (UI).
 
-## <a id="CD"> 1.2. Component diagram </a>
+## <a id="CD"> 2.2. Implementación view </a>
 
 
 ### Description of the Component Diagram (Updated)
@@ -52,32 +58,15 @@ This is a brief description of each component of the web application that we are
 
 - **dashboard:** This component implements a dashboard to show some general statistics about users and payments by graphics (income, outcome, number of players, etc.).
 
-## <a id="DM"> 1.3 Data Model </a>
+## <a id="DM"> 2.3 Data Model </a>
 <img alt="image" src="https://github.com/user-attachments/assets/05869d00-439f-4daa-bdec-2a2a664e14ff" />
 
 Note: the implementation of the requirements for 3rd sprint didn't changed the Data Model. that's why it stills the same as sprint 2
 
-# <a id="branding"> 2. Corporate Image </a>
-
-<img  alt="Screenshot 2025-10-14 at 12 04 14 PM" src="https://github.com/user-attachments/assets/138ffcc4-e821-459d-a6ae-fac6e96044df" />
-<img  alt="Screenshot 2025-10-14 at 12 04 27 PM" src="https://github.com/user-attachments/assets/726407c0-e899-4646-8889-ea28c084e704" />
-<img alt="Screenshot 2025-10-14 at 12 04 37 PM" src="https://github.com/user-attachments/assets/ea4bb341-a25f-4f35-9e62-5563a7eaf5f5" />
-<img  alt="Screenshot 2025-10-14 at 12 04 46 PM" src="https://github.com/user-attachments/assets/fc8a221e-3aba-4f23-8de4-895c7c9b34f5" />
-<img  alt="Screenshot 2025-10-14 at 12 04 56 PM" src="https://github.com/user-attachments/assets/6c808ed3-65fa-415c-9a6b-d43b3b8dc02e" />
-<img  alt="Screenshot 2025-10-14 at 12 05 18 PM" src="https://github.com/user-attachments/assets/bd370b68-b525-4f30-b8b9-f9e83a96a202" />
-
-# Screenshots of interfaces with integrated brand identity
-
-<img  alt="captura web cefusa 1" src="https://github.com/user-attachments/assets/b3565dd7-ed3a-49fa-9b86-e182d9fc3cd6" />
-<img  alt="captura web cefusa 2" src="https://github.com/user-attachments/assets/fc37ff67-7cf8-4d25-ac2a-4c51ec60f5d4" />
-<img  alt="captura web cefusa 3" src="https://github.com/user-attachments/assets/dd22a16a-914a-4cab-8d1a-c120f579f566" />
-<img  alt="captura web cefusa 4" src="https://github.com/user-attachments/assets/285ad90b-63bf-4e2c-863e-34b59e194b03" />
+# <a id="branding"> 3. Usability analysis </a>
 
 
-
-
-
-# <a id="Repository"> 3. Repository </a>
+# <a id="Repository"> 4. Repository </a>
 
 Here you will be able to see:
 - commits from each member.
@@ -89,7 +78,11 @@ https://github.com/AndresVelez31/CEFUSA.git
 # <a id="Video"> 4. Video </a>
 [Derivable 3 Video](https://youtu.be/pnz8hUAPrvE?si=lcFXOxmjNVNIEVYv)
 
-# <a id= "PM"> 5. Project management </a>
+# <a id= "PM"> 6. Project management </a>
+
+## <a id="B"> 6.1. Backlog </a>
+## <a id="WM"> 6.2. Weekly meetings </a>
+## <a id="R"> 6.2. Retrospective </a>
 
 [CEFUSA Project Management](https://github.com/AndresVelez31/CEFUSA/wiki)
 
