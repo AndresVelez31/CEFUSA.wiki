@@ -121,7 +121,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     |  | | |
+| **Sebastian Salazar Henao**     | I started with the development of my last requirement, a part of the CRUD that is in charge of the general information that is in the home page. | Personally, I didn´t have issues or problems. | The plan for the following week is to finish my requirement and start with the Derivable of the sprint. |
 | **Simon Mazo Gomez**            | fully completed the requirement that i got for this sprint: WhatsApp direct link through an wpp icon  | Nope, in this moment all's fine | Work on the deliverable 4 itself to complete the lecture in all ways. |
 | **Andres Felipe Velez Alvarez** |  | | |
 | **Sara Hurtado**                | I fullfit the requirement assigned to be during this Sprint, which is the About Us page.| everything is fine. | Work on the deliverable 4. |
