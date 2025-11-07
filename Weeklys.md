@@ -112,7 +112,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     |  | | |
+| **Sebastian Salazar Henao**     | The last week, we focus on planning the last sprint and review everything that is missing from the project. | In my case, I didn´t have issues with the planning or even with the development.| The plan for the following week is to start with the development of the last requirements of the Web Application. |
 | **Simon Mazo Gomez**            | last week, along with the team, the planning for the last sprint was done. By completing this sprint the full project should be completely done. | Not really, everything is working as planned | Start with the implementation of my requirement for this sprint with is create a direct link to Cefusa's WhatsAp. |
 | **Andres Felipe Velez Alvarez** |  | | |
 | **Sara Hurtado**                | last week we start planing sprint 4 | everithing is okey | start working on the final sprint, in my case the about us session. |
