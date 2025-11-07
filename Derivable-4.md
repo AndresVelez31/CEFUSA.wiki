@@ -14,6 +14,30 @@
 
 # <a id="Requirements"> 1. Project Requirements </a>
 
+|    **Requirement Identifier**      | **Requirement Description**| **Developed(YES/NO)**| **Sprint** | 
+|---------|-------------|----------|-----------|
+| **FN-01** | The system shall display a login page to complete the users authentication within 5 seconds under normal conditions. | YES  | |
+| **FN-02** | The system could display general CEFUSA's Information (tournaments, match day, social media, contact, photos, etc.) for it's users with a maximum charging time of 3 seconds. | YES |  |
+| **FN-03** | The system could provide administrators with the ability to post CEFUSA's general information (tournaments, match days, etc) in the home page with a maximum uploading time of 4 seconds. | YES |  |
+| **FN-04** | The system shall provide administrators with the ability to update users information (name, ID, phone number, email, birth date, address, etc.) with a maximum charging time of 3 seconds. | YES |  |
+| **FN-05** | The system shall provide administrators with the ability to delete Users (a full register) within 3 seconds. | YES |  |
+| **FN-06** | The system shall provide administrators with the ability to create a new user (name, ID, phone number, email, birth date, address, etc) within 3 seconds. | YES |  |
+| **FN-07** | The system could provide administrators with the ability to delete the content posted by themselves (news, blogs, tournaments, etc.) in the home page within 5 seconds. | YES | |
+| **FN-08** | The system shall display users information (name, ID, phone number, email, birth date, address, etc) depending on advanced criteria (filters) complying with the "habeas data" Colombian-law | YES | |
+| **FN-09** | If the administrator requests a data dashboard, then the system should display a detailed and graphical dashboard showing payments and players information filtered according to the administrator’s selected criteria, within 5 seconds. | YES | |
+| **FN-10** | The system could be able to let users contact support towards WhatsApp hyperlink in a logo that redirects them to the WhatsApp chat with support within 10 seconds. | YES | 4 |
+| **FN-11** | The system could display an “About Us” section with information about who we are, mission, vision, and quality policies of CEFUSA within 3 seconds. | YES | 4 |
+| **FN-12** | If the administrators request the export data feature then the system could be able to export downloadable information (tables, dataview) IN PDF or CSV format based on the administrator’s selection within 10 seconds. | YES | |
+| **FN-13** | After a user is successfully authenticated the system should assign a role-based permission set to the user. If the user is an administrator, they will be able to perfom all CRUD operations, and if is a teacher, they will be able to access user information in read-only mode within 4 second of login. | YES | |
+| **FN-14** | The system shall provide administrators with the ability to create a new payment (ID, amount, date, kind of account, account, payment objec) related with a user within 3 seconds. | YES | |
+| **FN-15** | The system shall provide administrators with the ability to update payment information (ID, amount, date, kind of account, 16 - account, payment object) with a maximum charging time of 3 seconds. | YES | |
+| **FN-16** | The system shall provide admins with the ability to delete payments (a full register) within 3 seconds. | YES | |
+| **FN-17** |The system shall display payments information (ID, amount, date, kind of account, account, payment object) depending on advanced criteria (filters) within 3 seconds. | YES | |
+| **FN-18** | If a user enters incorrect credentials during the login then the Cefusa system should display an authentication error message within 2 seconds. | YES | |
+| **FN-19** | If the user presses the “Forgot your password?” link in the login page then the system should be able to send the current password towards the user’s email within 1 minute. | YES | |
+| **FN-20** | If a user is already logged in then The system could provide users with the ability to log out the web application within 2 seconds. | YES | |
+
+
 # <a id="Architecture"> 2. System Design </a>
 
 ## <a id="DD"> 2.1. Deployment view </a>
