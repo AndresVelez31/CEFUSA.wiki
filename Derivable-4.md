@@ -90,9 +90,9 @@ Note: the implementation of the requirements for 3rd sprint didn't changed the D
 # <a id="branding"> 3. Usability analysis </a>
 | **Comment/Observation**                      | **Posible improvement action** | **Improvement Implementation (YES/NO)** | 
 |---------------------------------|---------------------------------|---------------------------|
-| The landing page should automatically adapt to different screen sizes and device types. |  | | 
-|The admin who manages the database should not be able to view user IDs or payment IDs. |  | | 
-| Ensure consistent formatting across the interface.For example,  the date format shown in the payment search must be the same as the format used in the database view.|  | | 
+| The landing page should automatically adapt to different screen sizes and device types. | Implement responsive design using CSS media queries or a responsive framework , Bootstrap or Tailwind). | | 
+|The admin who manages the database should not be able to view user IDs or payment IDs. | Hide the visualization of user and payment IDs for admins through interface restrictions. | | 
+| Ensure consistent formatting across the interface.For example,  the date format shown in the payment search must be the same as the format used in the database view.| Standardize all formats (dates, numbers, text) across the entire system to ensure consistency. | | 
 
 
 # <a id="Repository"> 4. Repository </a>
