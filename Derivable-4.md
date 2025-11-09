@@ -88,7 +88,12 @@ This is a brief description of each component of the web application that we are
 Note: the implementation of the requirements for 3rd sprint didn't changed the Data Model. that's why it stills the same as sprint 2
 
 # <a id="branding"> 3. Usability analysis </a>
-
+| **Comment/Observation**                      | **Posible improvement action** | **Improvement Implementation (YES/NO)** | 
+|---------------------------------|---------------------------------|---------------------------|
+| |  | | 
+| |  | | 
+| |  | | 
+| |  | | 
 
 # <a id="Repository"> 4. Repository </a>
 
