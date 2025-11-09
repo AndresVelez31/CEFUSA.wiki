@@ -16,26 +16,31 @@
 
 |    **Requirement Identifier**      | **Requirement Description**| **Developed(YES/NO)**| **Sprint** | 
 |---------|-------------|----------|-----------|
-| **FN-01** | The system shall display a login page to complete the users authentication within 5 seconds under normal conditions. | YES  | 2 |
+| **FN-01** | The system shall prompt the user with a login page to complete authentication within 5 seconds under normal conditions. | YES  | 2 |
 | **FN-02** | The system could display general CEFUSA's Information (tournaments, match day, social media, contact, photos, etc.) for it's users with a maximum charging time of 3 seconds. | YES | 3 |
 | **FN-03** | The system could provide administrators with the ability to post CEFUSA's general information (tournaments, match days, etc) in the home page with a maximum uploading time of 4 seconds. | YES | 4 |
-| **FN-04** | The system shall provide administrators with the ability to update users information (name, ID, phone number, email, birth date, address, etc.) with a maximum charging time of 3 seconds. | YES | 1 |
+| **FN-04** | The system shall provide administrators with the ability to update users information (first_name, last_name, doc_type, identification, birth_date, address, illness, emergency_phone, emergency_contact, health_center, health_insurance, etc...) with a maximum charging time of 3 seconds. | YES | 1 |
 | **FN-05** | The system shall provide administrators with the ability to delete Users (a full register) within 3 seconds. | YES | 2 |
-| **FN-06** | The system shall provide administrators with the ability to create a new user (name, ID, phone number, email, birth date, address, etc) within 3 seconds. | YES | 1 |
+| **FN-06** | The system shall provide administrators with the ability to create a new player (first_name, last_name, doc_type, identification, birth_date, address, illness, emergency_phone, emergency_contact, health_center, health_insurance, etc...) within 3 seconds. | YES | 1 |
 | **FN-07** | The system could provide administrators with the ability to delete the content posted by themselves (news, blogs, tournaments, etc.) in the home page within 5 seconds. | YES | 4 |
-| **FN-08** | The system shall display users information (name, ID, phone number, email, birth date, address, etc) depending on advanced criteria (filters) complying with the "habeas data" Colombian-law | YES | 1 |
+| **FN-08** | The system shall display player information (first_name, last_name, doc_type, identification, city, user_type) depending on simple criteria (filters) complying with the "habeas data" Colombian-law. | YES | 1 |
 | **FN-09** | If the administrator requests a data dashboard, then the system should display a detailed and graphical dashboard showing payments and players information filtered according to the administrator’s selected criteria, within 5 seconds. | YES | 2 |
 | **FN-10** | The system could be able to let users contact support towards WhatsApp hyperlink in a logo that redirects them to the WhatsApp chat with support within 10 seconds. | YES | 4 |
 | **FN-11** | The system could display an “About Us” section with information about who we are, mission, vision, and quality policies of CEFUSA within 3 seconds. | YES | 4 |
-| **FN-12** | If the administrators request the export data feature then the system could be able to export downloadable information (tables, dataview) IN PDF or CSV format based on the administrator’s selection within 10 seconds. | YES | 3 |
-| **FN-13** | After a user is successfully authenticated the system should assign a role-based permission set to the user. If the user is an administrator, they will be able to perfom all CRUD operations, and if is a teacher, they will be able to access user information in read-only mode within 4 second of login. | YES | 3 |
-| **FN-14** | The system shall provide administrators with the ability to create a new payment (ID, amount, date, kind of account, account, payment objec) related with a user within 3 seconds. | YES | 1 |
+| **FN-12** | If the administrators request the export data feature then the system could be able to export downloadable information (tables, dataview) IN PDF or .xlsx format based on the administrator’s selection within 10 seconds. | YES | 3 |
+| **FN-13** | After a user is successfully authenticated, the system should assign the appropriate role-based permission set. If the user is an administrator, they will be able to perform all CRUD operations. If the user is a teacher, they will have read-only access to user information. The role-based permissions must be applied within 4 seconds of login. | YES | 3 |
+| **FN-14** | - The system shall provide administrators with the ability to create a new payment (date, description, branch, reference_1, reference_2, player_name, reason, sales_invoice, receipt, comment) related with a Guardian within 3 seconds. | YES | 1 |
 | **FN-15** | The system shall provide administrators with the ability to update payment information (ID, amount, date, kind of account, 16 - account, payment object) with a maximum charging time of 3 seconds. | YES | 1 |
 | **FN-16** | The system shall provide admins with the ability to delete payments (a full register) within 3 seconds. | YES | 2 |
 | **FN-17** |The system shall display payments information (ID, amount, date, kind of account, account, payment object) depending on advanced criteria (filters) within 3 seconds. | YES | 1 |
 | **FN-18** | If a user enters incorrect credentials during the login then the Cefusa system should display an authentication error message within 2 seconds. | YES | 3 |
 | **FN-19** | If the user presses the “Forgot your password?” link in the login page then the system should be able to send the current password towards the user’s email within 1 minute. | YES | 3 |
 | **FN-20** | If a user is already logged in then The system could provide users with the ability to log out the web application within 2 seconds. | YES | 4 |
+| **FN-21** | The system shall provide administrators with the ability to create a new Guardian (first_name, last_name, doc_type, identification, birth_date, address, city, email, phone, regime_type, etc...) within 3 seconds. | YES | 1 |
+| **FN-22** | The system shall provide administrators with the ability to update guardian information (first_name, last_name, doc_type, identification, birth_date, address, city, email, phone, regime_type, etc...) with a maximum charging time of 3 seconds.  | YES | 1 |
+| **FN-23** | The system shall display player information (first_name, last_name, doc_type, identification, city, user_type) depending on simple criteria (filters) complying with the "habeas data" Colombian-law | YES | 1 |
+| **FN-24** | The system shall display player information (first_name, last_name, doc_type, identification, city, school, training_shift, age, illness ENUM "yes" "no" ) depending on advanced criteria (filters) complying with the "habeas data" Colombian-law. | YES | 1 |
+| **FN-25** | The system shall display player information (first_name, last_name, doc_type, identification, city, email, regime_type ) depending on advanced criteria (filters) complying with the "habeas data" Colombian-law. | YES | 1 |
 
 
 # <a id="Architecture"> 2. System Design </a>
