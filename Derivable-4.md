@@ -90,7 +90,7 @@ Note: the implementation of the requirements for 3rd sprint didn't changed the D
 # <a id="branding"> 3. Usability analysis </a>
 | **Comment/Observation**                      | **Posible improvement action** | **Improvement Implementation (YES/NO)** | 
 |---------------------------------|---------------------------------|---------------------------|
-| |  | | 
+| Make the landing screen adjust to the user’s screen size. |  | | 
 | |  | | 
 | |  | | 
 | |  | | 
