@@ -133,4 +133,4 @@
 | **Sebastian Salazar Henao**     |  | | |
 | **Simon Mazo Gomez**            |  | | |
 | **Andres Felipe Velez Alvarez** |  | | |
-| **Sara Hurtado**                |  | | |
+| **Sara Hurtado**                | I start working on the usability analysis for the last deliverable | Everything was okey | We have to do the final review for our proyect|
