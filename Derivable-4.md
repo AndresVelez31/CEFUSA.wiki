@@ -115,8 +115,11 @@ https://github.com/AndresVelez31/CEFUSA.git
 # <a id= "PM"> 6. Project management </a>
 
 ## <a id="B"> 6.1. Backlog </a>
+[CEFUSA's backlog](https://github.com/users/AndresVelez31/projects/2)
 ## <a id="WM"> 6.2. Weekly meetings </a>
+[In this link](https://github.com/AndresVelez31/CEFUSA/wiki/Weeklys)
 ## <a id="R"> 6.2. Retrospective </a>
+[In this link](https://github.com/AndresVelez31/CEFUSA/wiki/Retrospectives)
 
 [CEFUSA Project Management](https://github.com/AndresVelez31/CEFUSA/wiki)
 
