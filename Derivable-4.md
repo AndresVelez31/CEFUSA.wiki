@@ -121,6 +121,4 @@ https://github.com/AndresVelez31/CEFUSA.git
 ## <a id="R"> 6.2. Retrospective </a>
 [In this link](https://github.com/AndresVelez31/CEFUSA/wiki/Retrospectives)
 
-[CEFUSA Project Management](https://github.com/AndresVelez31/CEFUSA/wiki)
-
 **[Go back to main page](Home)**
