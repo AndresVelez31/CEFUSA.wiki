@@ -90,7 +90,7 @@ This is a brief description of each component of the web application that we are
 ## <a id="DM"> 2.3 Data Model </a>
 <img alt="image" src="https://github.com/user-attachments/assets/05869d00-439f-4daa-bdec-2a2a664e14ff" />
 
-Note: the implementation of the requirements for 3rd sprint didn't changed the Data Model. that's why it stills the same as sprint 2
+Note: the implementation of the requirements for 4rd sprint didn't changed the Data Model. that's why it stills the same as sprint 2 and 3.
 
 # <a id="branding"> 3. Usability analysis </a>
 | **Who view the app**| **Comment/Observation**                      | **Posible improvement action** | **Improvement Implementation (YES/NO)** | 
