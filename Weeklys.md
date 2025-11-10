@@ -131,7 +131,7 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     | The last week I finished my requirement and helped my team with missing details of the project. | I didn't hace blockers or problems the last week. | The plan for the last week of the sprint is to finish the derivable and present the review to the PO. |
-| **Simon Mazo Gomez**            |  | | |
+| **Simon Mazo Gomez**            | Recent work's been based on fully completing derivable 2 and to fully finish the page | I thought that I made a push with my requirement completed but it didn't worked | Fully finish the project, and to deploy it on the server the teacher gave us |
 | **Andres Felipe Velez Alvarez** |  | | |
 | **Sara Hurtado**                | I start working on the usability analysis for the last deliverable | Everything was okey | We have to do the final review for our proyect|
 
