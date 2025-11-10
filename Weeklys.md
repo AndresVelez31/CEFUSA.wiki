@@ -130,7 +130,7 @@
 
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
-| **Sebastian Salazar Henao**     |  | | |
+| **Sebastian Salazar Henao**     | The last week I finished my requirement and helped my team with missing details of the project. | I didn't hace blockers or problems the last week. | The plan for the last week of the sprint is to finish the derivable and present the review to the PO. |
 | **Simon Mazo Gomez**            |  | | |
 | **Andres Felipe Velez Alvarez** |  | | |
 | **Sara Hurtado**                | I start working on the usability analysis for the last deliverable | Everything was okey | We have to do the final review for our proyect|
