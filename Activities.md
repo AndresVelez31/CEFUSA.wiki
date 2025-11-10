@@ -1,8 +1,8 @@
 
 ## 1. Working Team
 
-|            **Name**            |        **GitHub**       |    **Role (Sprint 1)**   |   **Role (Sprint 2)**    |  **Role (Sprint 3)**     |
-|--------------------------------|-------------------------|--------------------------|--------------------------|--------------------------|
+|            **Name**            |        **GitHub**       |    **Role (Sprint 1)**   |   **Role (Sprint 2)**    |  **Role (Sprint 3)**     |   **Role (Sprint 4)** 
+|--------------------------------|-------------------------|--------------------------|--------------------------|--------------------------|--------------------------
 | **Sebastian Salazar Henao**    | @salazar1022            | Scrum Master / Developer | Developer                |Developer                 |
 | **Simon Mazo Gomez**           | @smg4315                | Developer                | Developer                |Developer                 |
 | **Andres Felipe Velez Alvarez**| @andresvelez31          | Developer                | Developer                |Scrum Master/ Developer   |
