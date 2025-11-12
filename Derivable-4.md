@@ -47,7 +47,7 @@
 
 ## <a id="DD"> 2.1. Deployment view </a>
 
-<img alt="UML Deployment Diagram_ CEFUSA" src="https://github.com/user-attachments/assets/cf0de61e-1928-4428-a08c-c56204e4a39f" />
+![WhatsApp Image 2025-11-11 at 16 32 59](https://github.com/user-attachments/assets/7a6efd61-92e3-4c72-a28f-cab4779db6f2)
 
 ### **Brief description (Updated).**
 - Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
