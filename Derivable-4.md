@@ -47,11 +47,12 @@
 
 ## <a id="DD"> 2.1. Deployment view </a>
 
-<img alt="UML Deployment Diagram_ CEFUSA (2)" src="https://github.com/user-attachments/assets/276a76a0-02ab-473a-9916-6ffe1d80694c" />
+<img alt="UML Deployment Diagram_ CEFUSA" src="https://github.com/user-attachments/assets/cf0de61e-1928-4428-a08c-c56204e4a39f" />
 
 ### **Brief description (Updated).**
 - Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
-- The Django project runs on a server (Windows, Linux, macOS).
+- The application runs on AWS EC2 Instance
+- The Django project runs on Amazon Linux.
 - OS tools: **Python 3.12**, **pip**, **Git**. -> * in the diagram represents: On MacOS is pip3
 - Project dependencies from `requirements.txt` : **Django**, **Plotly**, **Pandas**. 
     
