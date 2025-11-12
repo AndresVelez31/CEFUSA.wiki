@@ -114,7 +114,7 @@
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     | The last week, we focus on planning the last sprint and review everything that is missing from the project. | In my case, I didn´t have issues with the planning or even with the development.| The plan for the following week is to start with the development of the last requirements of the Web Application. |
 | **Simon Mazo Gomez**            | last week, along with the team, the planning for the last sprint was done. By completing this sprint the full project should be completely done. | Not really, everything is working as planned | Start with the implementation of my requirement for this sprint with is create a direct link to Cefusa's WhatsAp. |
-| **Andres Felipe Velez Alvarez** |  | | |
+| **Andres Felipe Velez Alvarez** | Last week we did the retrospective, planned the last sprint, and talked with the team to review what was missing from the project. | I didn't have any problems this week; everything is going well. | Our goal for this week is to start with the requirements for the sprint and finish the project.
 | **Sara Hurtado**                | last week we start planing sprint 4 | everithing is okey | start working on the final sprint, in my case the about us session. |
 
 # Weekly 14 (31-10-2025)
@@ -123,7 +123,7 @@
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     | I started with the development of my last requirement, a part of the CRUD that is in charge of the general information that is in the home page. | Personally, I didn´t have issues or problems. | The plan for the following week is to finish my requirement and start with the Derivable of the sprint. |
 | **Simon Mazo Gomez**            | fully completed the requirement that i got for this sprint: WhatsApp direct link through an wpp icon  | Nope, in this moment all's fine | Work on the deliverable 4 itself to complete the lecture in all ways. |
-| **Andres Felipe Velez Alvarez** |  | | |
+| **Andres Felipe Velez Alvarez** | I started with my requirement for this sprint, which was the CRUD delete part of content management, closely related to Sebastián's requirement, so we started working together. | I had some problems changing the content in the administration section and having it reflected in the customer view.| For this week, my goal is to finish this requirement and look for bugs or glitches in the web application to fix them.
 | **Sara Hurtado**                | I fullfit the requirement assigned to be during this Sprint, which is the About Us page.| everything is fine. | Work on the deliverable 4. |
 
 # Weekly 15 (07-11-2025)
@@ -132,7 +132,7 @@
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     | The last week I finished my requirement and helped my team with missing details of the project. | I didn't hace blockers or problems the last week. | The plan for the last week of the sprint is to finish the derivable and present the review to the PO. |
 | **Simon Mazo Gomez**            | Recent work's been based on fully completing derivable 4 and to fully finish the page | I thought that I made a push with my requirement completed but it didn't worked | Fully finish the project, and to deploy it on the server the teacher gave us |
-| **Andres Felipe Velez Alvarez** |  | | |
+| **Andres Felipe Velez Alvarez** | Last week I finished my tasks, changed some aspects of the UI and UX of the project, and we started working on the deliverable to complete both the project and the documentation. | I had some problems changing the font and adding the navigation bar in content management, but I managed it in the end. | This week we are focusing on the deliverable, looking for what is missing and completing everything.
 | **Sara Hurtado**                | I start working on the usability analysis for the last deliverable | Everything was okey | We have to do the final review for our proyect|
 
 # Weekly 16 (14-11-2025)
