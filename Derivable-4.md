@@ -75,7 +75,8 @@ External over HTTP: **Bootstrap Server** (UI).
 
 ### Description of the Component Diagram (Updated)
 
-<img alt="Diagrama de Componentes" src="https://github.com/user-attachments/assets/5344e8c5-d675-4dcf-a869-0905583d9259" />
+![WhatsApp Image 2025-11-11 at 16 32 59](https://github.com/user-attachments/assets/4a0bd6f7-1607-4b09-8955-fec59f55af48)
+
 
 
 This is a brief description of each component of the web application that we are developing:
