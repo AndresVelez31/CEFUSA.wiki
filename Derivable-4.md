@@ -47,6 +47,8 @@
 
 ## <a id="DD"> 2.1. Deployment view </a>
 
+<img alt="UML Deployment Diagram_ CEFUSA" src="https://github.com/user-attachments/assets/62f3c0f4-769c-4b79-ade6-05b288e51578" />
+
 ### **Brief description (Updated).**
 - Users on PC (Windows, Linux, macOS) or mobile devices (Android, iOS) access the CEFUSA app via HTTP using a browser.
 - The application runs on AWS EC2 Instance
