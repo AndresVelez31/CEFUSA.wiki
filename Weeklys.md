@@ -142,4 +142,4 @@
 | **Sebastian Salazar Henao**     |  | | |
 | **Simon Mazo Gomez**            |  | | |
 | **Andres Felipe Velez Alvarez** |  | | |
-| **Sara Hurtado**                || | | |
+| **Sara Hurtado**                |We made the review of our MVP proyect| | small problems with the deplyment | Nothimg, we finish |
