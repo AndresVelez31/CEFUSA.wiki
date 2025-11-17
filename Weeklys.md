@@ -142,4 +142,4 @@
 | **Sebastian Salazar Henao**     |  | | |
 | **Simon Mazo Gomez**            |  | | |
 | **Andres Felipe Velez Alvarez** | Last week, we finished the project documentation, deployed it with AWS EC2, and presented the final web application to the clients. | We had some issues during deployment, but we were able to get it done. | We have no plans for this week; the project is now complete, and we are proud of our work.|
-| **Sara Hurtado**                |We made the review of our MVP proyect| | small problems with the deplyment | Nothimg, we finish |
+| **Sara Hurtado**                |We made the review of our MVP proyect| small problems with the deplyment | Nothimg, we finish |
