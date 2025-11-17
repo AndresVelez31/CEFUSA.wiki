@@ -140,6 +140,6 @@
 | **Member**                      | **1. Work completed last week** | **2. Issues / blockers?** | **3. Plan for this week** |
 |---------------------------------|---------------------------------|---------------------------|---------------------------|
 | **Sebastian Salazar Henao**     |  | | |
-| **Simon Mazo Gomez**            |  | | |
+| **Simon Mazo Gomez**            | Final week we deployed the application, along with the team we build the review and retrospective, and receive final advices of the teacher for scaling the project | nope, we finished  | The project is done |
 | **Andres Felipe Velez Alvarez** | Last week, we finished the project documentation, deployed it with AWS EC2, and presented the final web application to the clients. | We had some issues during deployment, but we were able to get it done. | We have no plans for this week; the project is now complete, and we are proud of our work.|
 | **Sara Hurtado**                |We made the review of our MVP proyect| small problems with the deplyment | Nothimg, we finish |
