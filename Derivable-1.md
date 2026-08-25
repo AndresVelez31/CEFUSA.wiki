@@ -16,7 +16,7 @@
 
 # <a id="Introduction"> 1. Introduction </a>
 
-## <a id="ProductPer"> 1.1. Product perspective </a>
+## <a id="ProductPer"> 1. Justificación de la estructura de carpetas </a>
 
 The system to be developed is an independent web application aimed at the digital transformation of the administrative processes of the CEFUSA Football Corporation. Currently, the institution manages its information through Excel spreadsheets and informal channels, which generates problems in traceability, human errors, and lack of timely access to data.
 
